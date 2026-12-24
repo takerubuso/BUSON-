@@ -1,7 +1,7 @@
 :root{color-scheme:light;--ink:#111;--paper:#fff;--red:#f65c72;--deep:#c9203c;--dot:#1111112b;--line:3px;--bar:62px;--head:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 12px)}
-body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.75 "Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-x:clip;word-break:auto-phrase;text-wrap:pretty}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.75 "Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-x:clip;word-break:auto-phrase;line-break:strict;text-wrap:pretty}h2,h3{word-break:keep-all;overflow-wrap:anywhere}
 img,video{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .wrap{width:min(1280px,100%);margin-inline:auto;padding-inline:clamp(16px,3.4vw,40px)}
