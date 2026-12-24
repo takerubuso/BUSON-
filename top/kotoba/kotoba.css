@@ -1,0 +1,38 @@
+/* 言葉のボタン（日本語のページと、11の言葉のページ） */
+.lang{flex:none;position:relative}.lang summary{display:flex;align-items:center;gap:7px;height:42px;padding:0 12px 0 9px;border:var(--line) solid var(--ink);background:#fff;font-weight:900;font-size:14px;line-height:1;white-space:nowrap;cursor:pointer;list-style:none}.lang summary::-webkit-details-marker{display:none}.lang summary:hover,.lang[open] summary{background:#ffe1e6}
+.lang svg{flex:none;width:22px;fill:none;stroke:var(--ink);stroke-width:2}
+.bar .lang nav{position:absolute;top:calc(100% + 10px);inset-inline-end:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(136px,max-content));width:max-content;gap:0;padding:6px;background:#fff;border:4px solid var(--ink);font-family:-apple-system,"Segoe UI",Roboto,system-ui,sans-serif;font-weight:700;font-size:15px}
+.lang:not([open]) nav{display:none}.bar .lang nav a,.bar .lang nav a:nth-child(n){display:block;padding:10px 14px;line-height:1.5;text-align:left;background:none}html[dir=rtl] .bar .lang nav a{text-align:right}.bar .lang nav a:hover{background:#ffe1e6}.bar .lang nav [aria-current]{background:var(--red)}
+.ktip{display:block;padding:11px 16px;background:var(--ink);color:#fff;text-align:center;font:700 15px/1.45 -apple-system,"Segoe UI",Roboto,system-ui,sans-serif}.ktip:hover{background:var(--deep)}
+@media(max-width:860px){.lang summary{width:40px;height:40px;padding:0;justify-content:center}.lang summary span{display:none}}
+@media(max-width:560px){.bar .lang nav{position:fixed;top:calc(var(--bar) + 6px);inset-inline:10px;width:auto;grid-template-columns:repeat(2,minmax(0,1fr))}.bar:has(.lang) nav{gap:10px}.bar:has(.lang){gap:9px}.bar:has(.lang) .ask{padding-inline:9px}}
+@media(max-width:430px){html:lang(ja) .bar:has(.lang)>nav a[href="#can"]{display:none}}
+@media(max-width:400px){html:lang(ja) .bar:has(.lang)>nav{font-size:13px}}
+
+/* 11の言葉のページ：字の幅と折り返し */
+.kt body,.kt h2,.kt h3,.kt .cvm strong,.kt .kw b,.kt .yr li,.kt .vt h3{word-break:normal;overflow-wrap:break-word}.kt:lang(ko) body,.kt:lang(ko) :is(h2,h3,.cvm strong,.kw b,.yr li,.vt h3){word-break:keep-all}
+/* 韓国語：keep-all と text-wrap:balance・pretty が重なると、Safari と同じ種類のブラウザーがページごと落ちる（2026-12-24 に確かめた）。そろえる方をやめる */
+.kt:lang(ko),.kt:lang(ko) *{text-wrap:wrap!important}
+.kt body{line-height:1.6}.kt h2{font-size:clamp(28px,3.7vw,48px)}.kt .kl{margin:14px 0 0;max-width:none}.kt .kl span{background:#fff;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.1em .3em}
+.kt .cv h1{font-size:clamp(27px,4.1vw,54px)}.kt .cvb{height:clamp(330px,calc(100svh - 480px),450px);margin-top:20px}.kt .cva b{line-height:1.18;font-size:clamp(17px,min(calc(84cqw/var(--n)),calc(clamp(330px,calc(100svh - 480px),450px)*.3/var(--l,2))),56px)}.kt .cv h1 span{position:relative}
+.kt .bar nav{font-size:14px;gap:clamp(10px,1.5vw,22px)}.kt .kw b{font-size:18px;line-height:1.3}.kt .fl7 li{padding-right:20px;padding-left:28px;min-height:210px}.kt .fl7 b{font-size:16px}.kt .fl7 span{font-size:13.5px;line-height:1.5}.kt .fl7 em{font-size:13px}
+.kt .cases dl div{grid-template-columns:8.2em minmax(0,1fr)}.kt .cases dt{font-size:18px}.kt .key{display:block;line-height:1.9}.kt .key i{display:inline-block;margin-inline:0 7px;vertical-align:-2px}.kt .key .l{margin-inline-start:16px}.kt .dub{margin:26px 0 0;font-weight:700}.kt .yr li{font-size:12.5px;line-height:1.3}.kt .menu .sc{font-size:13px}.kt .tips h3{max-width:11em}
+.kt .fg:not(.f60) strong{font-size:clamp(22px,2.3vw,32px)}.kt .f60 strong{font-size:clamp(40px,5.6vw,82px)}
+@media(max-width:1200px){.kt .bar>nav a:nth-child(n+4){display:none}}
+@media(max-width:1020px){.kt .fl7 li,.kt .fl7 li:first-child{padding:14px 100px 14px 16px;min-height:0}.kt .fl7 span{font-size:15px}.kt .tips h3{max-width:none}}
+@media(max-width:980px){.kt .yr li{font-size:15px}}
+@media(max-width:860px){.kt .bar>nav{visibility:hidden}.kt .bar>nav a{display:none!important}.kt .cvb{height:auto}.kt .cvm{min-height:0;padding-bottom:22px}.kt .cvm strong{line-height:30px;margin-top:8px;max-width:none}.kt .cvm{background:#fff;display:block}.kt .cvm span{position:static;display:block;margin-top:4px}.kt .cvm::after{top:auto;bottom:auto}.kt .kw b{font-size:15px}.kt .kl{font-size:16px}.kt .cva b{font-size:clamp(16px,calc(98cqw/var(--n)),38px)}.kt .fl7 li,.kt .fl7 li:first-child{padding-right:110px}}
+
+/* 右から左に読む言葉（アラビア語）：左右のある形を裏返す */
+[dir=rtl] .bar nav{margin-left:0;margin-right:auto}[dir=rtl] :is(.kw button,.menu button){text-align:right}[dir=rtl] .stop{margin-left:0;margin-right:auto}
+[dir=rtl] .kw span{left:auto;right:0;border-width:4px 0 0 4px}[dir=rtl] .cases dt{font-size:22px}
+[dir=rtl] .menu .sc i{text-align:left}[dir=rtl] .menu .sc i b{padding:6px 0 6px 6px}[dir=rtl] .menu .t{background:linear-gradient(270deg,var(--b) 1.5px,#0000 0) 100% 0/25% 100%}[dir=rtl] .menu .t em{left:auto;right:0;border-left:var(--line) solid var(--ink);border-right:0}[dir=rtl] .speed p{margin:0 8px 0 0}
+[dir=rtl] .fl7 li{clip-path:polygon(20px 0,100% 0,calc(100% - 20px) 50%,100% 100%,20px 100%,0 50%);margin:0 0 0 -14px;padding:18px 28px 18px 20px}[dir=rtl] .fl7 li:first-child{clip-path:polygon(20px 0,100% 0,100% 100%,20px 100%,0 50%);padding-left:20px;padding-right:16px}[dir=rtl] .fl7 em{left:auto;right:28px}
+[dir=rtl] .yh{margin-left:0;margin-right:var(--l)}[dir=rtl] .yh b{padding:12px 8px 10px 0}[dir=rtl] .yr h3{padding:0 0 0 12px}[dir=rtl] .yr ul{background:linear-gradient(270deg,#1112 1.5px,#0000 0) 100% 0/calc(100%/11) 100%}[dir=rtl] .yr li{margin:0 0 0 5px}
+[dir=rtl] .x{right:auto;left:10px}[dir=rtl] .vm{border-right:0;border-left:4px solid var(--ink)}[dir=rtl] .vm .st,[dir=rtl] .vm .ct{direction:ltr}
+@media(min-width:861px){[dir=rtl] :is(.cvm,.cva){border-right:0;border-left:4px solid var(--ink)}[dir=rtl] :is(.cvm,.cva)::after{clip-path:polygon(100% 0,0 50%,100% 100%)}[dir=rtl] .cvm::after{left:auto;right:calc(25% - 4px)}[dir=rtl] .cva::after{right:auto;left:0}}
+@media(max-width:1020px){[dir=rtl] .fl7 li,[dir=rtl] .fl7 li:first-child{clip-path:none;margin:0;padding:14px 16px 14px 110px}[dir=rtl] .fl7 em{right:auto;left:12px}}
+@media(max-width:980px){[dir=rtl] .yr ul{background:none}[dir=rtl] .yr li{margin:0}}
+@media(max-width:860px){[dir=rtl] .cva{padding:18px 14px 18px 100px}[dir=rtl] .menu .t em{border:var(--line) solid var(--ink)}[dir=rtl] .speed p{margin:0}[dir=rtl] .vm{border-left:0}}
+@media(max-width:360px){[dir=rtl] .menu .t strong{font-size:11.5px;letter-spacing:-.02em}}
+.w9 h2,.w9 .lead b,.w9 .k-title h1,.w9 .wall .next em,.w9 .fg strong,.w9 .day h3,.w9 .nl time,.w9 .nums b,.w9 .yh b,.w9 .yr time,.w9 .cv h1,.w9 .hb h1,.w9 .mp h1,.w9 .cva b,.w9 .cvw span,.w9 .cases h3,.w9 .cases dt,.w9 .tips h3,.w9 .end p,.w9 .big,.w9 .cnt strong,.w9 .st1 b,.w9 .rule h3,.w9 .six b::before,.w9 .pg47 b,.w9 .go b,.w9 .rs strong,.w9 .hanko b,.w9 .lst h3{font-weight:900}

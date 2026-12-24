@@ -19,6 +19,7 @@
 - [PR案件・ライセンスビジネス](https://buson2025.com/buson-studio-business.html): お仕事の事例・納期の目安・お問い合わせ
 - [二次創作・商用利用ハブ](https://buson2025.com/hub.html): 二次創作と商用利用の早わかり
 - [日本全国あるあるマップ](https://buson2025.com/aruaru/map/): 47都道府県のご当地あるある漫画
+- [For businesses (English)](https://buson2025.com/en/business/): 企業向けページの英語版。ほかにインドネシア・ヒンディー・スペイン・ベトナム・ポルトガル・タイ・アラビア・台湾の中国語・韓国・ドイツの10の言葉がある
 - [よくあるご質問](https://buson2025.com/faq.html)
 - [サイトマップ](https://buson2025.com/sitemap.html)
 - [重要なお知らせ](https://buson2025.com/important.html)
