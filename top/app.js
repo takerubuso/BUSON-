@@ -76,7 +76,11 @@ const slide=d=>days.scrollBy({left:d*days.firstChild.offsetWidth,behavior:calm?'
 
 /* お知らせ。本番では /data/news.json に足した物が、そのまま上に出る */
 /* 書いた物（大使・お仕事など）に、自動の物（動画の節目・ゲーム。koushin.py が作る。3つまで）を日にちの順にまぜる */
-const newsList=l=>$('#nl').innerHTML=[...(D.auto||[]).slice(0,3),...l].sort((a,b)=>a.date<b.date?1:-1).slice(0,6).map(n=>`<a href="${esc(n.url)}"><img src="${n.img?`/top/img/${n.img}.webp`:esc(n.pic)}" alt="" loading="lazy"><time datetime="${n.date}">${day(n.date).full}</time><span><i>${esc(n.kind||'お知らせ')}</i>${esc(n.title)}</span>${ARROW(1)}</a>`).join('');newsList(D.news);
+/* 見えるのは新しい6件。のこりは「もっと見る」で、その場に開く */
+const NL=6,nl=$('#nl'),nm=$('#nlMore');let nlOpen=false;
+const nlShow=()=>{[...nl.children].forEach((a,i)=>a.hidden=!nlOpen&&i>=NL);nm.hidden=nl.children.length<=NL;nm.setAttribute('aria-expanded',nlOpen);nm.innerHTML=(nlOpen?'とじる':'もっと見る')+ARROW(1)};
+nm.onclick=e=>{nlOpen=!nlOpen;nlShow();if(nlOpen){if(!e.detail)nl.children[NL].focus()}else nl.children[NL-1].scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})};
+const newsList=l=>{nl.innerHTML=[...(D.auto||[]).slice(0,3),...l].sort((a,b)=>a.date<b.date?1:-1).map(n=>`<a href="${esc(n.url)}"><img src="${n.img?`/top/img/${n.img}.webp`:esc(n.pic)}" alt="" loading="lazy"><time datetime="${n.date}">${day(n.date).full}</time><span><i>${esc(n.kind||'お知らせ')}</i>${esc(n.title)}</span>${ARROW(1)}</a>`).join('');nlShow()};newsList(D.news);
 if(D.newsUrl)fetch(D.newsUrl).then(r=>r.json()).then(l=>newsList(l.map(n=>({date:n.date,kind:n.kind||D.news.find(o=>o.url.endsWith(n.url))?.kind,title:n.title.replace('【お知らせ】',''),url:new URL(n.url,location.origin).href,img:D.news.find(o=>o.url.endsWith(n.url))?.img,pic:new URL(n.thumbnail,location.origin).href})))).catch(()=>{});
 $('#asof').textContent=`再生回数は${day(D.asof).full.replace('.','年').replace('.','月')}日の時点です。`;
 
