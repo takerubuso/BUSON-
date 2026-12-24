@@ -396,7 +396,7 @@ const D={
   {
    "title": "猫舌な人の1日あるある",
    "id": "K9A4khQbwcc",
-   "views": 2071
+   "views": 2178
   },
   {
    "title": "寒がりな人の1日あるある",
@@ -468,6 +468,13 @@ const D={
    "title": "Sunoで作った歌のリール「お母さんの口ぐせを歌にしてみた」を公開しました",
    "url": "https://www.instagram.com/reel/DhKo7A_h_tA/",
    "img": "suno1"
+  },
+  {
+   "date": "2026-07-26",
+   "kind": "お仕事",
+   "title": "Airbnbの漫画と動画「Airbnbが大好きあるある」を公開しました",
+   "url": "https://www.instagram.com/p/DbQB2mXki22/",
+   "img": "airbnb1"
   }
  ],
  "auto": [
