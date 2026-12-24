@@ -396,7 +396,7 @@ const D={
   {
    "title": "猫舌な人の1日あるある",
    "id": "K9A4khQbwcc",
-   "views": 1761
+   "views": 1879
   },
   {
    "title": "寒がりな人の1日あるある",
@@ -461,6 +461,13 @@ const D={
    "title": "しきぶちゃんが「リゾートバイトダイブ」の公式アンバサダーになりました",
    "url": "https://kyodonewsprwire.jp/release/202602274713",
    "img": "dive"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "お仕事",
+   "title": "Sunoで作った歌のリール「お母さんの口ぐせを歌にしてみた」を公開しました",
+   "url": "https://www.instagram.com/reel/DhKo7A_h_tA/",
+   "img": "suno1"
   }
  ],
  "auto": [
