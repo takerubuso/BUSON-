@@ -491,9 +491,9 @@ const D={
    "SNSでPR",
    1,
    7,
-   "即日〜1週間",
-   1,
-   "最短 当日",
+   "約1週間",
+   3,
+   "最短 3日",
    "Instagram・TikTok・YouTube・X・Threads・漫画ブログで紹介"
   ],
   [
