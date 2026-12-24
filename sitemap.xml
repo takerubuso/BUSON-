@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://buson2025.com/buson-studio-business.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://buson2025.com/</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://buson2025.com/aruaru/map/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -131,5 +131,11 @@
     <lastmod>2026-09-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/hub.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

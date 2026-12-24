@@ -16,7 +16,9 @@
 - [あるある漫画ガイド](https://buson2025.com/aruaru/): BUSON の「○○あるある」シリーズ 1,500本超を結婚・職業・日常・都道府県・人物特性・部活動のジャンル別にまとめた公式ガイドハブ
 - [このサイトについて](https://buson2025.com/about-site.html): サイトの目的と運営方針
 - [会社情報](https://buson2025.com/company.html): 運営元情報
-- [PR案件・ライセンスビジネス](https://buson2025.com/buson-studio-business.html): 過去事例・お問い合わせ
+- [PR案件・ライセンスビジネス](https://buson2025.com/buson-studio-business.html): お仕事の事例・納期の目安・お問い合わせ
+- [二次創作・商用利用ハブ](https://buson2025.com/hub.html): 二次創作と商用利用の早わかり
+- [日本全国あるあるマップ](https://buson2025.com/aruaru/map/): 47都道府県のご当地あるある漫画
 - [よくあるご質問](https://buson2025.com/faq.html)
 - [サイトマップ](https://buson2025.com/sitemap.html)
 - [重要なお知らせ](https://buson2025.com/important.html)
@@ -26,7 +28,7 @@
 BUSON の漫画は外部ブログ [buson.blog.jp](https://buson.blog.jp/) でほぼ毎日更新されています。
 
 - あるある単発漫画（結婚・夫婦あるある、親・子育てあるある、職業あるある、日常あるある、都道府県あるある、性格・人物あるある、部活動あるある など 1,500本超）
-- ドラマしきぶシリーズ（超現代風源氏物語 859話の大長編、愛犬シリーズ、お局上司シリーズ、イジメの主犯シリーズ など）
+- ドラマしきぶシリーズ（超現代風源氏物語 全853話の大長編（完結）、愛犬シリーズ、お局上司シリーズ、イジメの主犯シリーズ など）
 - 漫画外伝・特別連載
 
 ## ニュース

@@ -1,260 +1,149 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BUSON STUDIO|あるある漫画家BUSONのキャラクター開発スタジオ</title>
-
-    <link rel="icon" href="images/favicon.png" type="image/png">
-
-    <meta name="description" content="あるある漫画家BUSON(ブソン)のキャラクター開発スタジオ。SNS総フォロワー100万人超の「しきぶちゃん」をはじめ、まるまーゆ・かいごぐま・DANNY & HARRY などのオリジナルキャラクターIPを企画・制作・展開しています。">
-    <meta name="author" content="BUSON">
-    <meta name="theme-color" content="#ff6fa1">
-
-    <!-- 接続事前確立(LCP改善) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-
-    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <!-- スタイルシートの読み込み -->
-    <link rel="stylesheet" href="css/style.css?v=20260822b">
-
-    <!-- お気に入りアイコン -->
-    <link rel="icon" href="images/favicon.ico">
-
-    <!-- JavaScriptファイルの読み込み -->
-    <script src="js/config.js?v=20260822" defer></script>
-    <script src="js/script.js?v=20260822" defer></script>
-    <script src="js/common.js?v=20260822" defer></script>
-    <meta name="google-site-verification" content="FdMbU7kLMR2sgEGi1mC8_bPj-LRjz15etmiphKCJR5k" />
-    <!-- Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHBG7K5K04"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-ZHBG7K5K04');
-    </script>
-    <!-- Open Graph -->
-    <meta property="og:title" content="BUSON STUDIO|あるある漫画家BUSONのキャラクター開発スタジオ">
-    <meta property="og:description" content="SNS総フォロワー100万人超。しきぶちゃん・まるまーゆ・かいごぐま・DANNY & HARRY などのオリジナルキャラクターIPを企画・制作・展開するスタジオ。">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://buson2025.com/">
-    <meta property="og:image" content="https://buson2025.com/images/logo.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="BUSON STUDIO ロゴ - あるある漫画家BUSONのキャラクター開発スタジオ">
-    <meta property="og:site_name" content="BUSON STUDIO">
-    <meta property="og:locale" content="ja_JP">
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@BUSON2025">
-    <meta name="twitter:creator" content="@BUSON2025">
-    <meta name="twitter:title" content="BUSON STUDIO|あるある漫画家BUSONのキャラクター開発スタジオ">
-    <meta name="twitter:description" content="SNS総フォロワー100万人超。しきぶちゃん・まるまーゆ・かいごぐま・DANNY & HARRY などのオリジナルキャラクターIPを企画・制作・展開するスタジオ。">
-    <meta name="twitter:image" content="https://buson2025.com/images/logo.png">
-    <meta name="twitter:image:alt" content="BUSON STUDIO ロゴ">
-    <link rel="canonical" href="https://buson2025.com/">
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BUSON STUDIO","alternateName":["ブソンスタジオ","BUSON スタジオ"],"url":"https://buson2025.com/","logo":"https://buson2025.com/images/logo.png","description":"あるある漫画家BUSONが手がけるキャラクター開発スタジオ。しきぶちゃん・まるまーゆ・かいごぐま・DANNY & HARRY などのオリジナルキャラクターIPを企画・制作・展開。","sameAs":["https://x.com/BUSON2025","https://www.youtube.com/channel/UCtRCF2NLRULCmf-oLAF455w","https://www.instagram.com/buson2025/","https://www.tiktok.com/@buson2025","https://www.threads.com/@buson2025","https://note.com/busonstudio","https://buson.blog.jp"],"founder":{"@type":"Person","name":"BUSON","alternateName":"ブソン"},"foundingDate":"2018-08","parentOrganization":{"@type":"Organization","name":"株式会社TAKER","alternateName":"TAKER INC."}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"BUSON STUDIO","url":"https://buson2025.com/","inLanguage":"ja-JP","publisher":{"@type":"Organization","name":"BUSON STUDIO"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://buson2025.com/?s={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"BUSON","alternateName":["ブソン","ぶそん"],"url":"https://buson2025.com/","image":"https://buson2025.com/face.png","sameAs":["https://x.com/BUSON2025","https://www.youtube.com/channel/UCtRCF2NLRULCmf-oLAF455w","https://www.instagram.com/buson2025/","https://www.tiktok.com/@buson2025","https://www.threads.com/@buson2025","https://note.com/busonstudio","https://buson.blog.jp"],"jobTitle":"漫画家・キャラクターデザイナー","worksFor":{"@type":"Organization","name":"BUSON STUDIO"},"knowsAbout":["あるある漫画","キャラクターデザイン","しきぶちゃん","源氏物語","AIクリエイティブ"],"description":"あるある漫画家。しきぶちゃん・まるまーゆなどのキャラクターを生み出すクリエイター。SNS総フォロワー100万人超。連載「超現代風源氏物語」は859話を超える長編シリーズ。"}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://buson2025.com/"}]}</script>
-    <!-- 視覚的非表示ユーティリティとスキップリンク + ハブ用スタイル -->
-    <style>
-      .visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-      .skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#fff;color:#000;padding:8px 16px;text-decoration:none;border:2px solid #ff6fa1;border-radius:4px}
-      .skip-link:focus{left:8px;top:8px}
-      .sp-only{display:none}
-      @media (max-width:600px){.sp-only{display:inline}}
-
-      /* ヒーロー */
-      .hub-hero{background:linear-gradient(180deg,#fff0f6 0%,#fff7fb 100%);border-radius:24px;padding:56px 20px;text-align:center}
-      .hub-hero .hero-title{font-size:2rem;font-weight:700;line-height:1.4;margin:0}
-      .hub-hero .hero-sub{margin:16px auto 0;max-width:720px;line-height:1.9;color:#555}
-      .hub-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;list-style:none;padding:28px 0 0;margin:28px auto 0;max-width:640px;border-top:1px solid #ffd1e1}
-      .hub-stats li{display:flex;flex-direction:column;align-items:center;text-align:center}
-      .hub-stats .num{font-size:1.75rem;font-weight:700;color:#ff6fa1;line-height:1.2}
-      .hub-stats .label{font-size:.85rem;color:#555;margin-top:4px}
-
-      /* IPラインナップ */
-      #ip{padding:48px 16px}
-      .ip-inner{max-width:1080px;margin:0 auto}
-      .ip-featured{display:flex;gap:32px;align-items:center;background:#fff;border:2px solid #ffb8cf;border-radius:24px;padding:32px;box-shadow:0 6px 24px rgba(255,107,136,.10)}
-      .ip-featured-img{flex:0 0 260px;text-align:center}
-      .ip-featured-img img{width:100%;max-width:260px;height:auto;border-radius:16px}
-      .ip-featured-body h3{font-size:1.6rem;margin:0 0 4px;color:#333}
-      .ip-featured-body .ip-tag{display:inline-block;background:#ff6fa1;color:#fff;font-size:.75rem;font-weight:700;border-radius:999px;padding:4px 12px;margin-bottom:10px}
-      .ip-featured-body p{line-height:1.9;color:#555;margin:0 0 16px}
-      .ip-btn{display:inline-block;padding:12px 28px;border-radius:999px;background:#ff6fa1;color:#fff;font-weight:700;text-decoration:none;transition:transform .15s}
-      .ip-btn:hover{transform:translateY(-2px)}
-      .ip-sub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
-      .ip-card{display:flex;flex-direction:column;background:#fff;border:1px solid #ffd1e1;border-radius:20px;padding:20px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
-      .ip-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(255,107,136,.12)}
-      .ip-card-img{height:150px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
-      .ip-card-img img{max-width:100%;max-height:150px;object-fit:contain;border-radius:12px}
-      .ip-card-img img.ip-icon-round{width:150px;height:150px;object-fit:cover;border-radius:50%}
-      .ip-card h3{font-size:1.1rem;margin:0 0 6px;color:#333;text-align:center}
-      .ip-card p{font-size:.85rem;color:#666;line-height:1.7;margin:0 0 10px;flex:1}
-      .ip-card .ip-link{font-size:.85rem;font-weight:700;color:#ff6fa1;text-align:center}
-      @media (max-width:800px){
-        .ip-featured{flex-direction:column;padding:24px;gap:16px}
-        .ip-featured-img{flex:none}
-        .ip-sub-grid{grid-template-columns:1fr}
-      }
-
-      /* お仕事・ライセンス */
-      #services{padding:48px 16px;background:#fff7fb;border-radius:24px}
-      .services-inner{max-width:1080px;margin:0 auto}
-      .service-card{display:block;background:#fff;border:1px solid #ffd1e1;border-radius:20px;padding:28px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
-      .service-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(255,107,136,.12)}
-      .service-card h3{font-size:1.2rem;margin:0 0 8px;color:#333}
-      .service-card p{font-size:.9rem;color:#666;line-height:1.8;margin:0 0 12px}
-      .service-featured{border:2px solid #ffb8cf;padding:36px;box-shadow:0 6px 24px rgba(255,107,136,.10)}
-      .service-featured h3{font-size:1.5rem}
-      .service-featured p{font-size:1rem;max-width:760px}
-      .service-mini{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:1px solid #ffd1e1;border-radius:16px;padding:16px 24px;margin-top:14px;text-decoration:none;color:inherit;transition:box-shadow .15s}
-      .service-mini:hover{box-shadow:0 6px 18px rgba(255,107,136,.12)}
-      .service-mini-text{font-size:.9rem;color:#555;line-height:1.7}
-      .service-mini .ip-link{flex-shrink:0;font-size:.85rem;font-weight:700;color:#ff6fa1}
-      @media (max-width:800px){.service-mini{flex-direction:column;align-items:flex-start;gap:8px}}
-
-      /* About */
-      .about-section{padding:48px 16px;background:#fff7fb;border-radius:24px;box-shadow:0 4px 16px rgba(255,107,136,.06)}
-      .about-inner{max-width:960px;margin:0 auto}
-      .about-section h2{text-align:center;margin-bottom:24px}
-      .about-lead{font-size:1.25rem;font-weight:700;color:#ff6fa1;text-align:center;margin:0 0 16px}
-      .about-text p{line-height:1.9;margin:0 0 12px}
-      .about-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
-      .about-cta-btn{display:inline-block;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .15s}
-      .about-cta-btn.primary{background:#ff6fa1;color:#fff}
-      .about-cta-btn.secondary{background:#fff;color:#ff6fa1;border:2px solid #ff6fa1}
-      .about-cta-btn:hover{transform:translateY(-2px)}
-      @media (max-width:600px){.hub-stats{gap:4px}.hub-stats .num{font-size:1.25rem}.hub-stats .label{font-size:.7rem}}
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUSON STUDIO｜あるある漫画家BUSONのキャラクター開発スタジオ</title>
+<meta name="description" content="あるある漫画家BUSON（ブソン）のキャラクター開発スタジオ。SNS総フォロワー100万人超の「しきぶちゃん」の漫画・動画・商品・広告を、企画から制作までお受けします。お仕事の実績と、毎日の新作も。">
+<meta name="author" content="BUSON">
+<meta name="theme-color" content="#f65c72">
+<link rel="canonical" href="https://buson2025.com/">
+<meta name="google-site-verification" content="FdMbU7kLMR2sgEGi1mC8_bPj-LRjz15etmiphKCJR5k">
+<meta property="og:title" content="BUSON STUDIO｜あるある漫画家BUSONのキャラクター開発スタジオ">
+<meta property="og:description" content="あるある漫画家BUSON（ブソン）のキャラクター開発スタジオ。SNS総フォロワー100万人超の「しきぶちゃん」の漫画・動画・商品・広告を、企画から制作までお受けします。お仕事の実績と、毎日の新作も。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buson2025.com/">
+<meta property="og:image" content="https://buson2025.com/top/ogp-index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="BUSON STUDIO">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BUSON2025">
+<meta name="twitter:creator" content="@BUSON2025">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHBG7K5K04"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-ZHBG7K5K04')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BUSON STUDIO","alternateName":["ブソンスタジオ","BUSON スタジオ"],"url":"https://buson2025.com/","logo":"https://buson2025.com/images/logo.png","description":"あるある漫画家BUSONが手がけるキャラクター開発スタジオ。「しきぶちゃん」の漫画・動画・商品・広告を企画・制作。","sameAs":["https://x.com/BUSON2025","https://www.youtube.com/channel/UCtRCF2NLRULCmf-oLAF455w","https://www.instagram.com/buson2025/","https://www.tiktok.com/@buson2025","https://www.threads.com/@buson2025","https://note.com/busonstudio","https://buson.blog.jp"],"founder":{"@type":"Person","name":"BUSON","alternateName":"ブソン"},"parentOrganization":{"@type":"Organization","name":"株式会社TAKER","alternateName":"TAKER INC.","foundingDate":"2018-12-03"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"BUSON STUDIO","url":"https://buson2025.com/","inLanguage":"ja-JP","publisher":{"@type":"Organization","name":"BUSON STUDIO"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://buson2025.com/?s={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"BUSON","alternateName":["ブソン","ぶそん"],"url":"https://buson2025.com/","image":"https://buson2025.com/face.png","sameAs":["https://x.com/BUSON2025","https://www.youtube.com/channel/UCtRCF2NLRULCmf-oLAF455w","https://www.instagram.com/buson2025/","https://www.tiktok.com/@buson2025","https://www.threads.com/@buson2025","https://note.com/busonstudio","https://buson.blog.jp"],"jobTitle":"漫画家・キャラクターデザイナー","worksFor":{"@type":"Organization","name":"BUSON STUDIO"},"knowsAbout":["あるある漫画","キャラクターデザイン","しきぶちゃん","源氏物語","AIクリエイティブ"],"description":"あるある漫画家。「しきぶちゃん」を生み出したクリエイター。SNS総フォロワー100万人超。連載「超現代風源氏物語」は全853話で完結。"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://buson2025.com/"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="/images/favicon.png" type="image/png"><link rel="stylesheet" href="/top/style.css?v=8e57e7fc">
 </head>
 <body>
-    <a class="skip-link" href="#main-content">本文へスキップ</a>
+<header class="bar">
+  <a class="logo" href="#top"><img src="/top/img/logo.png" alt="BUSON STUDIO" width="100" height="36"></a>
+  <nav aria-label="サイトの中"><a href="#works">お仕事の実績</a><a href="#ip">キャラクター</a><a href="#new">新作</a><a href="/buson-studio-business.html">企業の方へ</a><a href="/aruaru/map/">あるあるマップ</a></nav>
+  <a class="ask" href="#order">お仕事の相談</a>
+</header>
 
-    <!-- ヘッダープレースホルダー -->
-    <div id="header-placeholder"></div>
+<main id="top">
+  <section class="hero" aria-label="漫画の1ページ">
+    <div class="page" id="page">
+      <div class="koma k-title" data-k="t">
+        <h1><span>キャラクターで、</span><span><i class="q1">〝</i>あるある<i class="nami">〜</i><i class="q2">〟</i>を届ける。</span></h1>
+        <p class="who">あるある漫画家BUSONの<br>キャラクター開発スタジオ</p>
+      </div>
+      <button type="button" class="koma" data-k="m" id="kManga"></button>
+      <button type="button" class="koma" data-k="v" id="kVideo"></button>
+      <button type="button" class="koma" data-k="w" id="kWork"></button>
+      <button type="button" class="koma" data-k="c" id="kNeko"></button>
+      <svg class="lines" id="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <button type="button" class="shikibu" id="hero-shikibu" aria-label="しきぶちゃん"><img src="/top/pose/wave.webp" alt=""></button>
+    </div>
+    <div class="cta">
+      <a class="btn" href="#order">お仕事の相談をする</a><a class="btn sub" href="#works">実績を見る</a>
+      <button type="button" class="stop" id="stop" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M8 5v14M16 5v14"/><path class="g" d="M8 5l11 7-11 7z"/></svg><span>動きを止める</span></button>
+    </div>
+  </section>
 
-    <main id="main-content">
-        <!-- ヒーロー -->
-        <section id="top" class="hub-hero">
-            <h1 class="visually-hidden">BUSON STUDIO|あるある漫画家BUSONのキャラクター開発スタジオ</h1>
-            <p class="hero-title">キャラクターで、<br class="sp-only">“ある〜！”を届ける。</p>
-            <p class="hero-sub">BUSON STUDIO(ブソンスタジオ)は、あるある漫画家・キャラクターデザイナー<strong>BUSON(ブソン)</strong>のキャラクター開発スタジオです。オリジナルキャラクターIPの企画・制作から、漫画・アニメ・SNS展開までを一貫して手がけています。</p>
-            <ul class="hub-stats" role="list">
-                <li><span class="num">100万+</span><span class="label">SNS総フォロワー</span></li>
-                <li><span class="num">1,500+</span><span class="label">あるある漫画</span></li>
-                <li><span class="num">859+</span><span class="label">超現代風源氏物語</span></li>
-            </ul>
-        </section>
+  <section class="works" id="works">
+    <div class="wrap">
+      <h2>これまでのお仕事</h2>
+      <p class="lead">漫画のPRから、お菓子のパッケージ、国や県の広報まで。<br>これまでのお仕事は<b>100件以上</b>。ここでは、その一部を紹介します。</p>
+      <div class="pick" id="pick" role="group" aria-label="お仕事の種類"></div>
+      <div class="wall" id="wall"></div>
+      <p class="also">ほかにも、花王様「バスマジックリン」のPR漫画など、たくさんのお仕事を担当しました。<a href="/buson-studio-business.html#cases">くわしい事例を見る</a></p>
+    </div>
+  </section>
 
-        <!-- キャラクターIP -->
-        <section id="ip">
-            <div class="ip-inner">
-                <h2>キャラクターIP</h2>
+  <section class="fans" id="fans">
+    <div class="wrap">
+      <div class="fh"><h2>フォロワーは、<br>あわせて100万人超え。</h2><p class="lead">顔ひとつが、1万人です。</p></div>
+      <div class="faces" id="faces"></div>
+    </div>
+  </section>
 
-                <!-- 看板IP: しきぶちゃん -->
-                <div class="ip-featured">
-                    <div class="ip-featured-img">
-                        <img src="images/character/1.png" alt="しきぶちゃん" width="260" height="260" loading="eager">
-                    </div>
-                    <div class="ip-featured-body">
-                        <span class="ip-tag">看板キャラクター</span>
-                        <h3>しきぶちゃん</h3>
-                        <p>見る人に“ニヤッ”と元気を届ける、あるある漫画から生まれたキャラクター。紫式部をモデルに2017年にデビュー。長崎県警察「防犯あるある大使」や公正取引委員会の公式広報にも起用され、SNSから行政まで幅広く活躍中です。</p>
-                        <a href="https://shikibuworld.com/" target="_blank" rel="noopener noreferrer" class="ip-btn">しきぶちゃん公式サイトへ →</a>
-                    </div>
-                </div>
+  <section class="ip" id="ip">
+    <div class="wrap ipg">
+      <div class="who2">
+        <p class="tag">看板キャラクター</p>
+        <h2>しきぶちゃん</h2>
+        <p>見る人に〝ニヤッ〟と元気を届ける、あるある漫画から生まれたキャラクター。紫式部をモデルに2017年にデビュー。長崎県警察「防犯あるある大使」や公正取引委員会の公式広報にも起用され、SNSから行政まで幅広く活躍中です。</p>
+        <p class="now">いろいろな形で会えます</p>
+        <div class="forms" id="forms" role="group" aria-label="しきぶちゃんの形"></div>
+        <a class="btn sub" href="https://shikibuworld.com/">しきぶワールドへ</a>
+      </div>
+      <div class="stage">
+        <div class="frame" id="frame"></div>
+        <button type="button" class="shikibu" id="ip-shikibu" aria-label="しきぶちゃん"><img src="/top/pose/stand.webp" alt=""></button>
+      </div>
+    </div>
+  </section>
 
-                <!-- その他のIP -->
-                <div class="ip-sub-grid" style="display:none"><!-- 2026-10-03 本人依頼で一時非表示。再開時はstyleを外す -->
-                    <a href="https://maruma-yu.com/" target="_blank" rel="noopener noreferrer" class="ip-card">
-                        <div class="ip-card-img">
-                            <img src="images/ip/marumayu.jpg" alt="まるまーゆ" width="150" height="150" loading="lazy" class="ip-icon-round">
-                        </div>
-                        <h3>まるまーゆ</h3>
-                        <p>マル・ピィ・ウーの3匹が繰り広げる、やさしい世界のキャラクター。淡い色彩と小さな勇気の物語。</p>
-                        <span class="ip-link">公式サイトへ →</span>
-                    </a>
-                    <a href="https://kaigoguma.com/" target="_blank" rel="noopener noreferrer" class="ip-card">
-                        <div class="ip-card-img">
-                            <img src="images/ip/kaigoguma_face.png" alt="かいごぐま" width="150" height="150" loading="lazy" class="ip-icon-round">
-                        </div>
-                        <h3>かいごぐま</h3>
-                        <p>介護の現場の「あるある」に寄り添うクマのキャラクター。介護で働く人たちを応援するメディアを展開中。</p>
-                        <span class="ip-link">公式サイトへ →</span>
-                    </a>
-                    <a href="https://dannyandharry.com/" target="_blank" rel="noopener noreferrer" class="ip-card">
-                        <div class="ip-card-img">
-                            <img src="images/ip/dannyharry.png" alt="DANNY &amp; HARRY" width="150" height="150" loading="lazy">
-                        </div>
-                        <h3>DANNY &amp; HARRY</h3>
-                        <p>アヒルのダニーとハリネズミのハリー。レトロな床屋文化とポマードを愛する2人組のストリートメディア。</p>
-                        <span class="ip-link">公式サイトへ →</span>
-                    </a>
-                </div>
-            </div>
-        </section>
+  <section class="new" id="new">
+    <div class="wrap">
+      <div class="nh"><h2>毎日、新作が出ています</h2><div class="nav" id="nav"></div></div>
+      <p class="lead">漫画はお昼と夜に1本ずつ。「1日あるある」の動画も続いています。</p>
+    </div>
+    <div class="days" id="days"></div>
+    <div class="wrap more"><a class="btn sub" href="https://buson.blog.jp/">漫画ブログ</a><a class="btn sub" href="https://www.youtube.com/channel/UCtRCF2NLRULCmf-oLAF455w">YouTube</a><a class="btn sub" href="https://www.instagram.com/buson2025/">Instagram</a><small id="asof"></small></div>
+  </section>
 
-        <!-- 最新ニュース -->
-        <section id="news">
-            <h2>最新ニュース</h2>
+  <section class="news" id="news">
+    <div class="wrap"><h2>お知らせ</h2><div class="nl" id="nl"></div></div>
+  </section>
 
-            <!-- ニュース用スライダーコンテナ -->
-            <div class="news-slider-container">
-                <div class="news-slider" role="list">
-                    <!-- ニュース記事はJavaScriptで動的に生成されます -->
-                </div>
-                <button class="news-prev" aria-label="前のニュース">◀</button>
-                <button class="news-next" aria-label="次のニュース">▶</button>
+  <section class="order" id="order">
+    <div class="wrap"><i id="services"></i>
+      <h2>頼めることと、納期の目安</h2>
+      <p class="lead">頼みたいものを押すと、相談メールの下書きができます。</p>
+      <div id="orderBox"></div>
+      <div class="gates">
+        <a href="/buson-studio-business.html"><img class="pk" src="/top/img/nissin.webp" alt="" loading="lazy"><b>企業向けサービス</b><span>伝えたいことが、どんなあるあるになるのか。実際のお仕事で見られます。</span></a>
+        <a href="/hub.html"><img src="/top/hub/cba_1.webp" alt="" loading="lazy"><b>二次創作・商用利用ハブ</b><span>「これ、やっていい？」が、選ぶだけでわかります。</span></a>
+      </div>
+    </div>
+  </section>
 
-                <!-- スライダーのインジケーター -->
-                <div class="news-dots-container">
-                    <!-- ドットはJavaScriptで動的に生成されます -->
-                </div>
-            </div>
-        </section>
+  <section class="about" id="about">
+    <div class="wrap abg">
+      <div class="pic"><img src="/top/img/buson.webp" alt="BUSON" width="640" height="640" loading="lazy"></div>
+      <div>
+        <h2>BUSON STUDIO</h2>
+        <p>BUSON STUDIO（ブソンスタジオ）は、あるある漫画家・キャラクターデザイナーBUSON（ブソン）のキャラクター開発スタジオです。オリジナルキャラクターIPの企画・制作から、漫画・アニメ・SNS展開までを一貫して手がけています。</p>
+        <ul class="nums"><li><b>10年</b>最初の投稿は2016年5月</li><li><b>1,500本+</b>あるある漫画</li><li><b>853話</b>超現代風源氏物語（完結）</li></ul>
+      </div>
+    </div>
+    <div class="wrap"><div class="years" id="years"></div><div class="reads" id="reads"></div>
+      <p class="co">運営会社は<a href="https://takerbiz.com/">株式会社TAKER</a>。「100年続くキャラクター」を目指しています。</p></div>
+  </section>
+</main>
 
-        <!-- お仕事・ライセンス -->
-        <section id="services">
-            <div class="services-inner">
-                <h2>お仕事・ライセンス</h2>
-                <a href="buson-studio-business.html" class="service-card service-featured">
-                    <h3>企業向けサービス</h3>
-                    <p>キャラクターを起用したPR漫画・SNSプロモーション・キャラクターライセンス。SONY・Calbee・JRA・Visaなどの企業や、公正取引委員会・長崎県警察などの行政との実績があります。</p>
-                    <span class="ip-btn">サービス内容・実績を見る →</span>
-                </a>
-                <a href="https://shikibuworld.com/license/" target="_blank" rel="noopener noreferrer" class="service-mini">
-                    <span class="service-mini-text"><strong>二次創作・商用利用ハブ</strong> — ファン・クリエイター向けの公式ガイドライン・利用規約はこちら</span>
-                    <span class="ip-link">ハブを見る →</span>
-                </a>
-            </div>
-        </section>
+<noscript><h2>お仕事の実績</h2><ul><li>公正取引委員会 様：フリーランス法の公式広報</li><li>カルビー 様：じゃがりこ 期間限定コラボパッケージデザイン</li><li>スピーク 様：AI英会話アプリの漫画とアニメ</li><li>長崎県警察 様：防犯あるある大使（6年連続）</li><li>Airbnb 様：Airbnbが大好きあるある</li><li>SONY 様：NURO光 PR漫画</li><li>日清シスコ 様：ココナッツサブレのパッケージコラボ</li><li>Amazon Music 様：子育てBGMあるある</li><li>リゾートバイトダイブ 様：公式アンバサダーと「旅行あるある」</li><li>カルビー 様：漫画付きスナックの描き下ろし漫画</li><li>JRA 様：競馬初心者向けのPR漫画</li><li>Visa 様：キャッシュレス決済のメリットを伝える漫画</li><li>Suno 様：ママの口癖あるあるソング</li><li>ながさきピース文化祭2025：公式リーフレットのメインビジュアル</li><li>グリーン警備保障 様：キャラクターの起用と、警備員のあるある漫画</li><li>Netflix 様：「地面師たち」のPR漫画</li><li>ブレインスリープ 様：子育て睡眠あるある</li><li>森永乳業 様：粉ミルク「エコらくパック」のアニメ動画</li><li>コカ・コーラ 様：爽健美茶のPR漫画</li><li>森永製菓 様：お菓子のあるある漫画</li><li>コープ共済 様：子育てあるある</li><li>李錦記 様：オイスターソースのPR漫画</li><li>LINE 様：アプリの機能を紹介するイラスト</li></ul><h2>お知らせ</h2><ul><li><a href="/kiji/20260407.html">しきぶちゃんが令和8年度 長崎県警察「防犯あるある大使」に再委嘱されました</a></li><li><a href="/kiji/20240617.html">BUSON × 公正取引委員会 ― フリーランス法の公式広報にしきぶちゃんが登場しました</a></li><li><a href="/kiji/20250417.html">ながさきピース文化祭2025リーフレットにしきぶちゃんが起用されました!</a></li><li><a href="https://www.instagram.com/p/DaPrq4Vkszd/">グリーン警備保障の「警備員のお仕事あるある」を描きました</a></li><li><a href="https://www.instagram.com/p/DbfeJK-kkfw/">スピークのAI英会話アプリの漫画「英語を話せたらよかったと思う瞬間あるある」を描きました</a></li><li><a href="https://kyodonewsprwire.jp/release/202602274713">しきぶちゃんが「リゾートバイトダイブ」の公式アンバサダーになりました</a></li></ul><ul><li><a href="/company.html">会社情報</a></li><li><a href="/important.html">重要なお知らせ</a></li><li><a href="/buson-studio-business.html">企業向けサービス</a></li><li><a href="/hub.html">二次創作・商用利用ハブ</a></li><li><a href="/aruaru/map/">日本全国あるあるマップ</a></li><li><a href="/faq.html">よくあるご質問</a></li><li><a href="/about-site.html">このサイトについて</a></li><li><a href="/social-policy.html">ソーシャルメディアポリシー</a></li><li><a href="/privacy.html">プライバシーポリシー</a></li><li><a href="/creative-policy.html">クリエイティブポリシー</a></li><li><a href="/sitemap.html">サイトマップ</a></li><li><a href="https://takerbiz.com/">運営会社（株式会社TAKER）</a></li></ul></noscript>
+<footer>
+  <div class="wrap">
+    <div class="sns" id="sns"></div>
+    <div class="fl" id="fl"></div>
+    <p>このサイトに掲載のイラスト・写真・文章の無断転載を禁じます。すべての著作権はBUSON STUDIOに帰属します。</p>
+    <p>© 2026 BUSON STUDIO All Rights Reserved.</p>
+  </div>
+</footer>
 
-        <!-- About -->
-        <section id="about" class="about-section" aria-labelledby="about-heading">
-            <div class="about-inner">
-                <h2 id="about-heading">BUSON STUDIOについて</h2>
-                <p class="about-lead">あるある漫画で笑いを届けて7年半。SNS総フォロワー100万人超のキャラクター開発スタジオ。</p>
-                <div class="about-text">
-                    <p>2018年から続く漫画ブログ「<a href="https://buson.blog.jp" target="_blank" rel="noopener noreferrer">BUSONコンテンツ</a>」では、あるある漫画を1,500本以上公開中。ジャンル別の<a href="/aruaru/">あるある漫画ガイド</a>から全作品をたどれます。看板連載「<strong>超現代風源氏物語</strong>」は累計859話を超える長期シリーズで、現代風アレンジで描かれる新しい古典の楽しみ方を提案しています。</p>
-                    <p>運営会社は<a href="https://takerbiz.com/" target="_blank" rel="noopener noreferrer">株式会社TAKER</a>。キャラクターIPの企画・制作・ライセンスビジネスを通じて、「100年続くキャラクター」を目指しています。</p>
-                </div>
-                <div class="about-cta">
-                    <a href="/buson-studio-business.html" class="about-cta-btn primary">法人案件・コラボ依頼</a>
-                    <a href="https://takerbiz.com/" target="_blank" rel="noopener noreferrer" class="about-cta-btn secondary">運営会社</a>
-                </div>
-            </div>
-        </section>
-    </main>
-     <!-- フッタープレースホルダー -->
-    <div id="footer-placeholder"></div>
+<script src="/top/data.js?v=5b4e813b"></script>
+<script src="/top/new.js"></script>
+<script src="/top/lib.js?v=1e1695c8"></script>
+<script src="/top/app.js?v=1f4aead3"></script>
 </body>
 </html>
