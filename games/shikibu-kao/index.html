@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>なんでその顔？診断｜しきぶちゃんのゲーム</title>
+<meta name="description" content="8つのあるあるに、顔でこたえる診断ゲーム。6人のうち、だれに似ているかが分かります。無料・登録なし。">
+<link rel="icon" href="/images/favicon.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BUSON STUDIO">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="なんでその顔？診断">
+<meta property="og:description" content="8つのあるあるに、顔でこたえる診断ゲーム。6人のうち、だれに似ているかが分かります。無料・登録なし。">
+<meta property="og:url" content="https://buson2025.com/games/shikibu-kao/">
+<meta property="og:image" content="https://buson2025.com/games/shikibu-kao/share/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BUSON2025">
+<link rel="canonical" href="https://buson2025.com/games/shikibu-kao/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Mochiy+Pop+One&display=swap">
+<style>
+:root{color-scheme:light;--ki:#ffee2b;--kuro:#141414;--aka:#e8141c;--pink:#ff86cf;--w:min(100vw,480px)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--ki);color:var(--kuro);font:800 17px/1.5 "M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.ori{word-break:keep-all;overflow-wrap:anywhere}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:4px solid #1b7fd6;outline-offset:3px}
+main{width:var(--w);min-height:100%;margin:auto;padding:12px 16px 16px;display:flex;flex-direction:column}
+main.hito{height:100%}
+.pop{font-family:"Mochiy Pop One","M PLUS Rounded 1c",sans-serif;font-weight:400;color:#fff;-webkit-text-stroke:9px var(--kuro);paint-order:stroke fill;line-height:1.15;margin:0;text-wrap:balance}
+.btn{display:block;width:100%;min-height:58px;border:0;border-radius:99px;background:var(--aka);color:#fff;font-size:20px;padding:10px 24px}
+.btn.kuro{background:var(--kuro)}
+.btn:active{transform:scale(.96)}
+
+/* はじめ */
+#hajime{text-align:center;justify-content:center;gap:clamp(14px,3vh,30px)}
+#hajime .pop{font-size:clamp(46px,min(calc(var(--w)*.165),11vh),76px)}
+#hajime .pop span{color:var(--pink);display:block}
+.rokunin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}
+.rokunin b{display:block;font-size:14px;line-height:1.3;margin-top:4px}
+.rokunin img{height:min(calc(var(--w)*.25),15vh);margin:auto;object-fit:contain;object-position:bottom}
+#hajime p{margin:0;font-size:clamp(20px,calc(var(--w)*.058),26px)}
+
+/* 上の帯 */
+.ue{display:flex;align-items:center;gap:7px;height:44px;flex:none}
+.ue i{flex:1;height:10px;border-radius:9px;border:2.5px solid var(--kuro);background:#fff}
+.ue i.sumi{background:var(--aka)}
+.oto{width:44px;height:44px;border:0;background:none;padding:9px;margin-right:-8px}
+.oto svg{width:26px;height:26px;display:block}
+
+/* お題 */
+.dai{flex:1;min-height:0;display:flex;flex-direction:column;background:#fff;border:4px solid var(--kuro);border-radius:24px;overflow:hidden;max-height:calc(var(--w)*1.32);animation:kuru .26s ease-out}
+@keyframes kuru{from{transform:translateX(46px);opacity:0}}
+.dai img{flex:1;min-height:0;width:100%;object-fit:contain;padding-top:6px}
+.dai h2{flex:none;margin:0;padding:6px 16px 14px;font-size:clamp(19px,calc(var(--w)*.054),24px);line-height:1.45;text-align:center;text-wrap:pretty}
+.toi{flex:none;text-align:center;margin:12px 0 8px;font-size:18px}
+.te{flex:none;display:flex;justify-content:center;gap:6px;padding-bottom:8px}
+.te button{flex:1;border:0;background:none;padding:0;transition:transform .18s,opacity .18s}
+.te button:nth-child(1){transform:rotate(-5deg) translateY(6px)}
+.te button:nth-child(2){transform:rotate(-1.6deg)}
+.te button:nth-child(3){transform:rotate(1.6deg)}
+.te button:nth-child(4){transform:rotate(5deg) translateY(6px)}
+.te img{width:100%;filter:drop-shadow(0 3px 0 rgba(0,0,0,.28))}
+.te button.eranda{transform:translateY(-26px) scale(1.14);z-index:1}
+.te.kimari button:not(.eranda){opacity:.35}
+
+/* だれに似ているか */
+#kimeru{justify-content:center;text-align:center;gap:clamp(12px,3vh,28px)}
+#kimeru .pop{font-size:clamp(30px,calc(var(--w)*.088),42px)}
+.ushiro{--c:min(calc((var(--w) - 56px)/3),calc((100vh - 190px)/2.9));display:grid;grid-template-columns:repeat(3,auto);gap:12px;justify-content:center}
+.card{position:relative;width:var(--c);aspect-ratio:340/475;transition:opacity .3s,transform .45s cubic-bezier(.3,1.5,.5,1)}
+.card img{position:absolute;inset:0;width:100%;height:100%}
+.card .omote{transform:scaleX(0)}
+.kimatta .card{opacity:.22}
+.kimatta .atari{opacity:1;transform:scale(1.16);z-index:1}
+.kimatta .atari .ura{animation:tojiru .16s .25s ease-in forwards}
+.kimatta .atari .omote{animation:hiraku .26s .41s cubic-bezier(.3,1.7,.6,1) forwards}
+@keyframes tojiru{to{transform:scaleX(0)}}
+@keyframes hiraku{to{transform:scaleX(1)}}
+
+/* 結果 */
+#owari{text-align:center;gap:0}
+.kao{height:min(calc(var(--w)*.66),42vh);width:100%;object-fit:contain;object-position:bottom;border-bottom:4px solid var(--kuro)}
+.anata{margin:0 0 4px;font-size:18px}
+#owari h1{font-size:clamp(34px,calc(var(--w)*.108),50px);position:relative;margin-top:-26px}
+#owari h1 small{font-size:.62em}
+.type{margin:8px 0 2px;font-size:clamp(21px,calc(var(--w)*.06),27px);line-height:1.35}
+.setsu{margin:0 0 14px;font-weight:500;font-size:16px;line-height:1.6;text-wrap:pretty}
+.hoka{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:4px solid var(--kuro);border-radius:20px;padding:10px 4px;margin-bottom:14px;font-size:clamp(12px,calc(var(--w)*.037),15px);line-height:1.35}
+.hoka div+div{border-left:3px solid var(--kuro)}
+.hoka img{height:66px;margin:4px auto 2px;object-fit:contain}
+.hoka b{font-size:18px}
+.share{margin:0 0 16px}
+.share p{margin:0 0 6px;font-size:16px}
+.share div{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px}
+.share a{display:grid;place-items:center;min-height:58px;border-radius:18px;background:var(--kuro);color:#fff;font-size:19px;text-decoration:none}
+.share a:active{transform:scale(.96)}
+.share a:focus-visible{outline:4px solid #1b7fd6;outline-offset:3px}
+.share .line{background:#06c755;color:#062b14}
+@media(hover:hover) and (pointer:fine){.share .line{display:none}}
+.copy{background:none;border:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-size:16px;justify-self:center}
+.nido{display:grid;gap:10px}
+.furikaeri{margin-top:26px}
+.furikaeri h2{font-size:22px;margin:0 0 8px}
+.furikaeri li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:center;text-align:left;font-weight:500;font-size:15px;line-height:1.45;padding:10px 0;border-top:3px solid var(--kuro)}
+.furikaeri ul{list-style:none;margin:0;padding:0}
+.furikaeri q{quotes:none;display:block;font-weight:800;font-size:18px}
+@media(max-height:620px){.toi{margin:6px 0 4px}.te{width:86%;margin:auto}#hajime{gap:12px}.rokunin{gap:8px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="data.js"></script>
+<script>
+{
+  const app = document.getElementById('app');
+  const { kao, hito, dai } = DATA, keys = Object.keys(hito), N = dai.length;
+  const img = (n, alt = '', cls = '') => `<img src="img/${n}.webp" alt="${alt}" class="${cls}" draggable="false">`;
+  let st = { men: 'hajime', i: 0, kotae: [] }, oto = true, timers = [];
+  try { oto = localStorage.getItem('sonokao-oto') !== 'off'; } catch (e) {}
+  const ori = (t) => `<span class="ori">${t.replaceAll('|', '<wbr>')}</span>`;
+  // シェア。公開したらゲームの住所を入れる（例 'https://buson2025.com/games/.../'）。
+  // 人ごとのページ（住所 + 'hanako/' など）を置くと、リンクのカードに share/ のその人の絵が出る。
+  const KOKAI = 'https://buson2025.com/games/shikibu-kao/', TAG = 'なんでその顔診断';
+  const bun = (h) => `私は「${h.name}タイプ」でした！\n${h.type}\n\nあなたは、だれに似てる？`;
+  function shareRen(k) {
+    const h = hito[k], url = KOKAI && KOKAI + k + '/', q = (o) => Object.entries(o).filter(([, v]) => v).map(([a, v]) => a + '=' + encodeURIComponent(v)).join('&');
+    return [
+      ['x', 'X', 'https://x.com/intent/tweet?' + q({ text: bun(h) + '\n', hashtags: TAG, url })],
+      ['threads', 'Threads', 'https://www.threads.com/intent/post?' + q({ text: bun(h), tag: TAG, url })],
+      ['line', 'LINE', 'https://line.me/R/share?' + q({ text: `【なんでその顔？診断】\n${bun(h)}${url ? '\n' + url : ''}` })],
+    ];
+  }
+  const later = (f, ms) => timers.push(setTimeout(f, ms));
+  const hayai = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  // 音。最初に押した時に読みこむ。診断に正解はないので、正解・不正解に聞こえる音は使わない
+  let ctx, buf = {};
+  function otoJunbi() {
+    if (ctx) { if (ctx.state !== 'running') ctx.resume(); return; }
+    const A = window.AudioContext || window.webkitAudioContext;
+    if (!A) return;
+    ctx = new A(); ctx.resume();
+    ['mekuru', 'erabu', 'kao_n', 'kao_s', 'kao_m', 'kao_g', 'kekka'].forEach((n) => fetch(`oto/${n}.mp3`).then((r) => r.arrayBuffer())
+      .then((b) => new Promise((ok, ng) => ctx.decodeAudioData(b, ok, ng))).then((b) => { buf[n] = b; }).catch(() => {}));
+  }
+  function narasu(n, v = 0.6) {
+    if (!oto || !ctx || !buf[n]) return;
+    const s = ctx.createBufferSource(), g = ctx.createGain();
+    s.buffer = buf[n]; g.gain.value = v; s.connect(g).connect(ctx.destination); s.start();
+  }
+
+  const ue = () => `<div class="ue" role="img" aria-label="${N}問中${st.i + 1}問目">${dai.map((_, i) => `<i class="${i <= st.i ? 'sumi' : ''}"></i>`).join('')}
+    <button class="oto" data-do="oto" aria-label="${oto ? '音を消す' : '音を出す'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/>${oto ? '<path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>' : '<path d="m16 9 5 6m0-6-5 6"/>'}</svg></button></div>`;
+
+  const men = {
+    hajime: () => `<main id="hajime" class="hito">
+      <h1 class="pop">なんで<span>その顔？</span></h1>
+      <p>あなたは、だれに似てる？</p>
+      <div class="rokunin">${keys.map((h) => `<div>${img('hero_' + h)}<b>${hito[h].name}</b></div>`).join('')}</div>
+      <button class="btn" data-do="start">はじめる</button></main>`,
+
+    dai: () => { const d = dai[st.i]; return `<main class="hito">${ue()}
+      <section class="dai">${img('dai_' + d.id)}<h2>${ori(d.text)}</h2></section>
+      <p class="toi">あなたは、どの顔？</p>
+      <div class="te">${Object.keys(kao).map((k) => `<button data-do="erabu" data-k="${k}">${img('shikibu_' + k, kao[k][1])}</button>`).join('')}</div></main>`; },
+
+    kimeru: () => { const t = shindan(st.kotae)[0].k; return `<main id="kimeru" class="hito">
+      <h1 class="pop">あなたに<br>似ているのは…</h1>
+      <div class="ushiro">${keys.map((h) => `<div class="card ${h === t ? 'atari' : ''}">${img(h + '_ura', '', 'ura')}${h === t ? img(h + '_' + hito[h].kao, hito[h].name, 'omote') : ''}</div>`).join('')}</div></main>`; },
+
+    owari: () => { const r = shindan(st.kotae), t = r[0], h = hito[t.k], yobi = (k) => hito[k].name.replace('ちゃん', ''); return `<main id="owari">
+      <p class="anata">あなたは</p>
+      ${img('hero_' + t.k, h.name, 'kao')}
+      <h1 class="pop">${h.name}<small>タイプ</small></h1>
+      <p class="type">${h.type}</p>
+      <p class="setsu">${ori(h.text)}</p>
+      <section class="share"><p>けっかをシェア</p><div>${shareRen(t.k).map(([c, n, u]) => `<a class="${c}" href="${u.replaceAll('&', '&amp;')}" target="_blank" rel="noopener" aria-label="${n}でシェア">${n}</a>`).join('')}</div></section>
+      <section class="hoka">${[['2番目に似ている人', r[1].k], ['いちばん似ていない人', r[r.length - 1].k]].map(([a, k]) => `<div>${a}${img('hero_' + k)}<b>${yobi(k)}</b></div>`).join('')}</section>
+      <div class="nido"><button class="btn" data-do="start">もういちど</button><button class="copy" data-do="copy">文字をコピー</button></div>
+      <section class="furikaeri"><h2>${yobi(t.k)}と同じ顔を選んだお題</h2><ul>${dai.filter((d, i) => d.mina[t.k][0] === st.kotae[i]).map((d) => `<li>${img(t.k + '_' + d.mina[t.k][0], kao[d.mina[t.k][0]][1])}<span>${ori(d.text)}<q>「${ori(d.mina[t.k][1])}」</q></span></li>`).join('')}</ul></section></main>`; },
+  };
+
+  function kaku(modoshi) {
+    timers.forEach(clearTimeout); timers = [];
+    app.innerHTML = men[st.men]();
+    app.style.height = st.men === 'owari' ? 'auto' : '100%';
+    scrollTo(0, 0);
+    if (st.men !== 'kimeru') return;
+    const owaru = () => { st.men = 'owari'; kaku(); };
+    if (modoshi || hayai) { owaru(); return; }
+    later(() => { app.querySelector('.ushiro').classList.add('kimatta'); narasu('mekuru', 0.7); }, 1100);
+    later(() => narasu('kekka', 0.7), 1500);
+    later(owaru, 2500);
+  }
+
+  app.addEventListener('click', (ev) => {
+    const b = ev.target.closest('[data-do]');
+    if (!b) return;
+    otoJunbi();
+    const d = b.dataset.do;
+    if (d === 'start') { narasu('erabu'); st = { men: 'dai', i: 0, kotae: [] }; kaku(); }
+    if (d === 'erabu') {
+      const te = b.parentElement;
+      if (te.classList.contains('kimari')) return;
+      te.classList.add('kimari'); b.classList.add('eranda'); narasu('kao_' + b.dataset.k, 0.8);
+      later(() => { st.kotae[st.i] = b.dataset.k; if (st.i + 1 < N) st.i += 1; else st.men = 'kimeru'; kaku(); }, hayai ? 0 : 420);
+    }
+    if (d === 'oto') {
+      oto = !oto; try { localStorage.setItem('sonokao-oto', oto ? 'on' : 'off'); } catch (e) {}
+      const w = document.createElement('div'); w.innerHTML = ue(); b.replaceWith(w.querySelector('.oto'));
+    }
+    if (d === 'copy') {
+      const t = shindan(st.kotae)[0], h = hito[t.k];
+      const s = `【なんでその顔？診断】\n${bun(h)}${KOKAI ? '\n' + KOKAI + t.k + '/' : ''}`;
+      const ok = () => { b.textContent = 'コピーしました'; later(() => { b.textContent = '文字をコピー'; }, 1800); };
+      const ng = () => { b.textContent = 'コピーできませんでした'; later(() => { b.textContent = '文字をコピー'; }, 1800); };
+      try { navigator.clipboard.writeText(s).then(ok, ng); } catch (e) { ng(); }
+    }
+  });
+
+  // 絵を先に読んでおく
+  dai.forEach((d) => { new Image().src = `img/dai_${d.id}.webp`; });
+  keys.forEach((h) => ['n', 's', 'm', 'g', 'ura'].forEach((k) => { new Image().src = `img/${h}_${k}.webp`; }));
+
+  // ページが新しくなっても、遊んでいる途中から続ける
+  const hot = window.claude && window.claude.hot;
+  const start = (d) => { if (d && d.men && men[d.men]) st = { men: d.men, i: d.i, kotae: d.kotae }; kaku(true); };
+  if (hot && hot.snapshot) hot.snapshot(() => st);
+  if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+}
+</script>
+</body>
+</html>
