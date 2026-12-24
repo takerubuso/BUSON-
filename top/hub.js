@@ -14,7 +14,7 @@ function judge(h,d){
   if(['fan','stamp','goods','sns','shop'].includes(d))return {k:'ok',big:'できます！',t:'999体のどの絵柄でも使えます。今のお仕事や活動に、そえて使う形です。',keep:1,l:[c(3),c(8)]};
   return {k:'talk',big:'先に、<br>ご相談ください',t:'CBAのガイドには、この使い方がはっきり書かれていません。大きく広げる使い方は、別のご相談になります。',l:[MAIL,c(4)]}}
  if(NO[d])return {k:'no',big:'できません',t:NO[d][0],l:[g(NO[d][1])]};
- if(OK.includes(d))return {k:'ok',big:'できます！',t:'使えるのは、持っているNFTに描かれたしきぶちゃんです。'+(d==='shop'?'今あるお店に、そえて使う形なら大丈夫です。':h==='b'&&!['vt','av'].includes(d)?'契約すると、スタンダードしきぶちゃんも使えます。':''),keep:1,l:[g(1),...(h==='b'?[g(3)]:[g(13)])]};
+ if(OK.includes(d))return {k:'ok',big:'できます！',t:'使えるのは、持っているNFTに描かれたしきぶちゃんです。'+(d==='shop'?'今あるお店に、そえて使う形なら大丈夫です。':d==='vt'?'AIのVチューバーは、できません。':h==='b'&&!['vt','av'].includes(d)?'契約すると、スタンダードしきぶちゃんも使えます。':''),keep:1,l:[g(1),...(h==='b'?[g(3)]:[g(13)])]};
  return h==='b'?{k:'cond',big:'契約すれば、<br>できます',t:(d==='game'?'アプリやゲーム1つにつき、':'漫画やアニメで、')+'ジャンル枠を1つ使います。先に、スタンダードしきぶちゃんの契約を結びます。',keep:1,l:[g(3),MAIL]}:{k:'cond',big:'50点以上で、<br>できます',t:'漫画・アニメ・アプリ・ゲームは、50点以上を持って、契約を結んだ方が作れます。',l:[g(3)]}}
 let h='a',d='stamp';const pic={ok:['joy','clap','laugh'],cond:['point','talk'],no:['tere','niyari'],talk:['talk','wave']};let k=0;
 const chip=(id,l,cur)=>$(id).innerHTML=l.map(([v,n])=>`<button type="button" data-v="${v}" aria-pressed="${v===cur}">${n}</button>`).join('');chip('#hold',HOLD,h);chip('#want',DO,d);
