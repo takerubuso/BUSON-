@@ -57,7 +57,7 @@ if($('#faces')){
  let done=false;new IntersectionObserver(([e])=>{if(e.isIntersecting&&!done&&moving){done=true;const r=box.getBoundingClientRect();wave(r.left,r.top+r.height/2)}},{threshold:.4}).observe(box);
 }
 /* 年表：続いている物は帯で見せる */
-if($('#years'))$('#years').innerHTML=`<div class="yh" aria-hidden="true">${Array.from({length:11},(_,i)=>`<b>${2016+i}</b>`).join('')}</div>`+D.years.map(([n,l])=>`<div class="yr"><h3>${n}</h3><ul>${l.map(([a,b,t,big,when])=>`<li class="${big?'big':''}" style="--a:${a-2015};--b:${b-2014}"><time>${when||(a===b?a:a+'–'+b)}</time><span>${t}</span></li>`).join('')}</ul></div>`).join('');
+if($('#years'))$('#years').innerHTML=`<div class="yh" aria-hidden="true">${Array.from({length:11},(_,i)=>`<b>${2016+i}</b>`).join('')}</div>`+D.years.map(([n,l])=>`<div class="yr"><h3>${n}</h3><ul>${l.map(([a,b,t,big,when])=>`<li class="${big?'hot':''}" style="--a:${a-2015};--b:${b-2014}"><time>${when||(a===b?a:`<s>${a}–${b}</s>`)}</time><span>${t}</span></li>`).join('')}</ul></div>`).join('');
 
 /* 下の一覧 */
 $('#sns').innerHTML=D.sns.map(([n,u])=>`<a href="${u}">${n}</a>`).join('');$('#fl').innerHTML=D.fl.map(([n,u])=>`<a href="${u}">${n}</a>`).join('');
