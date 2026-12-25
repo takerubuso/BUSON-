@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://buson2025.com/about-site.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14,13 +14,13 @@
   </url>
   <url>
     <loc>https://buson2025.com/company.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://buson2025.com/creative-policy.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -32,13 +32,13 @@
   </url>
   <url>
     <loc>https://buson2025.com/faq.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://buson2025.com/important.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -49,32 +49,26 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://buson2025.com/line.html</loc>
-    <lastmod>2026-05-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://buson2025.com/privacy.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://buson2025.com/sitemap.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://buson2025.com/social-policy.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://buson2025.com/aruaru/</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -110,25 +104,25 @@
   </url>
   <url>
     <loc>https://buson2025.com/kiji/20240617.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://buson2025.com/kiji/20250417.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://buson2025.com/kiji/20260407.html</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://buson2025.com/games/</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -137,6 +131,78 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/senzakura/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/brother.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/claimer.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/dog.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/genji.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/girlfriend.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/girlsbar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/ijime.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/insta.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/kirei.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/kowai.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://buson2025.com/aruaru/otsubone.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://buson2025.com/en/business/</loc>

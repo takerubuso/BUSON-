@@ -1,267 +1,52 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>クリエイティブ・ポリシー | BUSON STUDIO</title>
-
-    <link rel="icon" href="images/favicon.png" type="image/png">
-    
-    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/common.js" defer></script>
-    <style>
-        /* ポリシーページのスタイル */
-        .policy-container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-        
-        .page-title {
-            font-size: 28px;
-            font-weight: 700;
-            color: #ff6b88;
-            margin-bottom: 10px;
-            text-align: center;
-            position: relative;
-            padding-bottom: 10px;
-        }
-        
-        .page-title::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 60px;
-            height: 3px;
-            background: #ffd1dc;
-            border-radius: 2px;
-        }
-
-        .page-subtitle {
-            text-align: center;
-            font-size: 16px;
-            color: #666;
-            margin-bottom: 30px;
-            font-weight: 500;
-        }
-        
-        .policy-content {
-            background: white;
-            border-radius: 15px;
-            padding: 25px;
-            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-            margin-bottom: 30px;
-        }
-        
-        .policy-intro {
-            background-color: #fff9fb;
-            border-radius: 10px;
-            padding: 20px;
-            margin-bottom: 30px;
-            border: 1px dashed #ffd1dc;
-            font-weight: 500;
-            line-height: 1.8;
-            text-align: center;
-        }
-
-        .policy-section {
-            margin-bottom: 40px;
-        }
-        
-        .policy-section h2 {
-            font-size: 20px;
-            color: #ff6b88;
-            margin-bottom: 15px;
-            padding-bottom: 8px;
-            border-bottom: 1px dotted #ffd1dc;
-            text-align: left;
-        }
-        
-        .policy-section p {
-            margin-bottom: 15px;
-            line-height: 1.8;
-            color: #333;
-        }
-        
-        /* 制作区分（画像・アニメ）の見出し */
-        .sub-category {
-            display: inline-block;
-            background-color: #888;
-            color: white;
-            font-size: 12px;
-            padding: 3px 10px;
-            border-radius: 15px;
-            margin-bottom: 8px;
-            margin-top: 10px;
-        }
-
-        .sub-category.anime {
-            background-color: #ff9eb5;
-        }
-
-        .sub-category.image {
-            background-color: #8cc3ff;
-        }
-
-        strong {
-            background: linear-gradient(transparent 70%, #ffd1dc 70%);
-            font-weight: 700;
-        }
-        
-        .policy-update {
-            text-align: right;
-            font-size: 14px;
-            color: #888;
-            margin-top: 30px;
-            border-top: 1px solid #eee;
-            padding-top: 15px;
-        }
-        
-        .return-button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 12px 30px;
-            background-color: #ffd1dc;
-            color: #4a4a4a;
-            text-decoration: none;
-            border-radius: 25px;
-            font-weight: 500;
-            transition: background-color 0.3s, color 0.3s;
-            text-align: center;
-        }
-        
-        .return-button:hover {
-            background-color: #ff6b88;
-            color: white;
-        }
-        
-        .button-container {
-            text-align: center;
-            margin-top: 30px;
-        }
-    </style>
-    <!-- Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHBG7K5K04"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-ZHBG7K5K04');
-    </script>
-    <!-- Meta Description -->
-    <meta name="description" content="BUSON STUDIOがAIとともに作品を生み出すための指針。著作者としての責任と、キャラクター・世界観を中心にAIをどう活用するかをまとめたクリエイティブ・ポリシーです。">
-    <!-- Open Graph -->
-    <meta property="og:title" content="クリエイティブ・ポリシー | BUSON STUDIO">
-    <meta property="og:description" content="AIとともに作品を生み出すための指針。著作者としての責任とキャラクター・世界観を中心に、AIの活用方針をまとめたクリエイティブ・ポリシーです。">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://buson2025.com/creative-policy.html">
-    <meta property="og:image" content="https://buson2025.com/images/logo.png">
-    <meta property="og:site_name" content="BUSON STUDIO">
-    <meta property="og:locale" content="ja_JP">
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@BUSON2025">
-    <meta name="twitter:title" content="クリエイティブ・ポリシー | BUSON STUDIO">
-    <meta name="twitter:description" content="AIとともに作品を生み出すための指針。著作者としての責任とキャラクター・世界観を中心に、AIの活用方針をまとめたクリエイティブ・ポリシーです。">
-    <meta name="twitter:image" content="https://buson2025.com/images/logo.png">
-    <link rel="canonical" href="https://buson2025.com/creative-policy.html">
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BUSON STUDIO","url":"https://buson2025.com/","logo":"https://buson2025.com/images/logo.png","sameAs":["https://x.com/BUSON2025","https://www.youtube.com/channel/UCtRCF2NLRULCmf-oLAF455w","https://www.instagram.com/buson2025/","https://www.tiktok.com/@buson2025","https://www.threads.com/@buson2025","https://buson.blog.jp"],"founder":{"@type":"Person","name":"BUSON","alternateName":"ブソン"}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"BUSON STUDIO","url":"https://buson2025.com/","inLanguage":"ja-JP","publisher":{"@type":"Organization","name":"BUSON STUDIO"}}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>クリエイティブ・ポリシー｜BUSON STUDIO</title>
+<meta name="description" content="BUSON STUDIOがAIとともに作品を生み出すための指針。著作者としての責任と、キャラクター・世界観を中心にAIをどう活用するかをまとめたクリエイティブ・ポリシーです。">
+<meta name="author" content="BUSON">
+<meta name="theme-color" content="#f65c72">
+<link rel="canonical" href="https://buson2025.com/creative-policy.html">
+<meta property="og:title" content="クリエイティブ・ポリシー｜BUSON STUDIO">
+<meta property="og:description" content="BUSON STUDIOがAIとともに作品を生み出すための指針。著作者としての責任と、キャラクター・世界観を中心にAIをどう活用するかをまとめたクリエイティブ・ポリシーです。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buson2025.com/creative-policy.html">
+<meta property="og:image" content="https://buson2025.com/top/ogp-index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="BUSON STUDIO">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BUSON2025">
+<meta name="twitter:creator" content="@BUSON2025">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHBG7K5K04"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-ZHBG7K5K04')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://buson2025.com/"},{"@type":"ListItem","position":2,"name":"クリエイティブ・ポリシー","item":"https://buson2025.com/creative-policy.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="/images/favicon.png" type="image/png"><link rel="stylesheet" href="/top/style.css?v=61d044d2"><link rel="stylesheet" href="/top/kami.css?v=9c6bfecb">
+<link rel="stylesheet" href="/top/menu.css?v=554e5bd1">
+<link rel="stylesheet" href="/top/kotoba/kotoba.css?v=92ac17e1">
 </head>
-<body>
-    <a href="#main-content" class="skip-link">メインコンテンツにスキップ</a>
-    <div id="header-placeholder"></div>
-    
-    <main id="main-content" tabindex="-1">
-        <div class="policy-container">
-            <h1 class="page-title">クリエイティブ・ポリシー</h1>
-            <p class="page-subtitle">〜 AIとともに作品を生み出すための指針 〜</p>
-            
-            <div class="policy-content">
-                <div class="policy-intro">
-                    <p>BUSON STUDIOは、最新技術を柔軟に取り入れながら、<br>
-                    変わらない情熱と責任を持って作品づくりに取り組んでいます。<br>
-                    この指針は、AI時代においても“BUSONの作品”であり続けるための基本姿勢です。</p>
-                </div>
-
-                <div class="policy-section">
-                    <h2>0. すべては「楽しんでいただく」ために</h2>
-                    <p>手描きでもAIでも、使う道具が何であれ目的は変わりません。<br>
-                    「この作品で誰かを笑顔にできるか」「心を動かせるか」。<br>
-                    創作の核心は常にここにあります。<br>
-                    技術よりも<strong>“作品としての面白さ”を最優先</strong>に追求します。</p>
-                </div>
-                
-                <div class="policy-section">
-                    <h2>1. 私は「総監督」であり、最前線のクリエイターでもある</h2>
-                    <p>AIは頼れるスタッフであり、私はその指揮をとる総監督です。<br>
-                    構図・表情・動き・世界観の方向性など、最終的な判断は必ず私自身が行います。</p>
-                    <p>そして生成された素材を磨き上げ、作品に落とし込む“現場の職人”でもあり続けます。<br>
-                    静止画でもアニメーションでも、最終的な表現の責任はすべて私にあります。</p>
-                </div>
-                
-                <div class="policy-section">
-                    <h2>2. AIが参照するのは、私自身の世界観</h2>
-                    <p>AIには、私がこれまで描き続けてきたキャラクター・イラスト・設定資料を<strong>参照</strong>として与えています。<br>
-                    私がAIに渡す参照素材は<strong>自分自身の創作物に限り</strong>、他者の著作物や商標、特定の作家の画風を狙って模倣・流用することはしません。</p>
-                    <p>第三者の模倣ではなく、自分自身の創作アーカイブを方向性として与え、その範囲内で世界観を広げるための活用です。</p>
-                </div>
-                
-                <div class="policy-section">
-                    <h2>3. AI出力は「完成品」ではなく、創作のスタート地点</h2>
-                    
-                    <span class="sub-category image">画像制作</span>
-                    <p>AIが生成する画像はあくまで原石です。<br>
-                    形を整え、色を調整し、質感を加え、違和感を削り、細部まで磨き上げることで初めて“作品”として完成します。</p>
-
-                    <span class="sub-category anime">アニメーション制作</span>
-                    <p>動画生成AIを使い、キャラクターの画像や参照素材をもとに、AIが映像クリップ全体をまとめて生成する手法で制作しています。<br>
-                    キーフレームの間を後から埋める“補間”ではなく、生成モデルが映像をまるごと作り出す方式です。動きそのものを描くのはAIですが、どんな動き・間・感情にするかという演出を決め、参照素材や秒ごとの指示で狙いを伝え、生成された多数の候補から選び抜いて仕上げる——その総監督が私です。</p>
-                </div>
-                
-                <div class="policy-section">
-                    <h2>4. 多くの案から、たった一つを選び抜く</h2>
-                    <p>AIは“楽をする道具”ではなく、より良い表現を探すためのブレーンです。<br>
-                    数多くの案を生成し、その中から最高の1枚・最適な動きを選び抜く。</p>
-                    <p>そしてその選択と仕上げこそ、クリエイターの責任と技術が最も発揮される工程です。</p>
-                </div>
-                
-                <div class="policy-section">
-                    <h2>5. キャラクターと世界観こそ、創作の核</h2>
-                    <p>どれだけAIが進化しても、キャラクターの個性や、物語の温度感や、世界の空気感は、人が育てるものです。<br>
-                    AIはその世界を“広げる道具”であって、置き換える存在ではありません。<br>
-                    IPは唯一無二の財産であり、作品づくりの中心にあります。</p>
-                </div>
-                
-                <div class="policy-section">
-                    <h2>6. 数字を見るが、数字に支配されない</h2>
-                    <p>再生数や反応は重要な指標ですが、数字のために方向性を変えることはしません。<br>
-                    「自分が面白い」と「皆さんが見たい」が重なる地点で勝負します。</p>
-                </div>
-                
-                <div class="policy-section">
-                    <h2>7. AIと共に作る。そして作品の責任は私にある</h2>
-                    <p>AIは大切なパートナーですが、構図、動き、世界観、仕上げなどすべての最終決定は私が行います。<br>
-                    AIに依存せず、ひとりのクリエイターとして責任と誇りを持って作品を届けます。</p>
-                </div>
-                
-                <div class="policy-update">
-                    制定日：2025年12月4日<br>
-                    最終更新日：2026年6月24日
-                </div>
-            </div>
-            
-            <div class="button-container">
-                <a href="index.html" class="return-button">トップページに戻る</a>
-            </div>
-        </div>
-    </main>
-    
-    <div id="footer-placeholder"></div>
+<body class="km creative-policy">
+<header class="bar">
+  <a class="logo" href="/"><img src="/top/img/logo.png" alt="BUSON STUDIO トップへ" width="100" height="36"></a>
+  <nav class="mn" id="mn" aria-label="サイトのメニュー"><a href="/" class=tp>トップ</a><a href="/#works">お仕事の実績</a><a href="/#ip">キャラクター</a><a href="/#new">新作</a><a href="/buson-studio-business.html">企業の方へ</a><a href="/aruaru/">漫画</a><a href="/aruaru/map/">あるあるマップ</a><a href="/games/">ゲーム</a></nav>
+  <details class="lang"><summary aria-label="言葉を選ぶ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18z"/></svg><span lang="ja">日本語</span></summary><nav aria-label="言葉を選ぶ"><a href="/buson-studio-business.html" hreflang="ja" lang="ja" aria-current=page>日本語</a><a href="/en/business/" hreflang="en" lang="en">English</a><a href="/id/business/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/hi/business/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/business/" hreflang="es" lang="es">Español</a><a href="/vi/business/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/pt/business/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/th/business/" hreflang="th" lang="th">ไทย</a><a href="/ar/business/" hreflang="ar" lang="ar" dir=rtl>العربية</a><a href="/zh-tw/business/" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="/ko/business/" hreflang="ko" lang="ko">한국어</a><a href="/de/business/" hreflang="de" lang="de">Deutsch</a></nav></details>
+  <a class="ask" href="/buson-studio-business.html#order">お仕事の相談</a>
+  <button type="button" class="mnb" id="mnb" aria-expanded="false" aria-controls="mn"><i></i>メニュー</button>
+</header>
+<main>
+<section class="kb" aria-labelledby="h"><div class="wrap"><h1 id="h">クリエイティブ・<wbr>ポリシー</h1><button type="button" class="shikibu" id="ksk" aria-label="しきぶちゃん" data-p="guts"><img src="/top/pose/guts.webp" alt=""></button></div></section>
+<div class="kg"><nav class="mo" aria-label="目次"><details open><summary>目次</summary><ol><li><a href="#s1">すべては「楽しんでいただく」ために</a></li><li><a href="#s2">私は「総監督」であり、最前線のクリエイターでもある</a></li><li><a href="#s3">AIが参照するのは、私自身の世界観</a></li><li><a href="#s4">AI出力は「完成品」ではなく、創作のスタート地点</a></li><li><a href="#s5">多くの案から、たった一つを選び抜く</a></li><li><a href="#s6">キャラクターと世界観こそ、創作の核</a></li><li><a href="#s7">数字を見るが、数字に支配されない</a></li><li><a href="#s8">AIと共に作る。そして作品の責任は私にある</a></li></ol></details></nav><div class="bun"><div class="hajime"><p class="sub">〜 AIとともに作品を生み出すための指針 〜</p> <p>BUSON STUDIOは、最新技術を柔軟に取り入れながら、<br> 変わらない情熱と責任を持って作品づくりに取り組んでいます。<br> この指針は、AI時代においても“BUSONの作品”であり続けるための基本姿勢です。</p> </div><section id="s1"><h2><i>0</i>すべては「楽しんでいただく」ために</h2>  <p>手描きでもAIでも、使う道具が何であれ目的は変わりません。<br> 「この作品で誰かを笑顔にできるか」「心を動かせるか」。<br> 創作の核心は常にここにあります。<br> 技術よりも<strong>“作品としての面白さ”を最優先</strong>に追求します。</p> </section><section id="s2"><h2><i>1</i>私は「総監督」であり、最前線のクリエイターでもある</h2>  <p>AIは頼れるスタッフであり、私はその指揮をとる総監督です。<br> 構図・表情・動き・世界観の方向性など、最終的な判断は必ず私自身が行います。</p><p>そして生成された素材を磨き上げ、作品に落とし込む“現場の職人”でもあり続けます。<br> 静止画でもアニメーションでも、最終的な表現の責任はすべて私にあります。</p> </section><section id="s3"><h2><i>2</i>AIが参照するのは、私自身の世界観</h2>  <p>AIには、私がこれまで描き続けてきたキャラクター・イラスト・設定資料を<strong>参照</strong>として与えています。<br> 私がAIに渡す参照素材は<strong>自分自身の創作物に限り</strong>、他者の著作物や商標、特定の作家の画風を狙って模倣・流用することはしません。</p><p>第三者の模倣ではなく、自分自身の創作アーカイブを方向性として与え、その範囲内で世界観を広げるための活用です。</p> </section><section id="s4"><h2><i>3</i>AI出力は「完成品」ではなく、創作のスタート地点</h2>  <h3>画像制作</h3><p>AIが生成する画像はあくまで原石です。<br> 形を整え、色を調整し、質感を加え、違和感を削り、細部まで磨き上げることで初めて“作品”として完成します。</p><h3>アニメーション制作</h3><p>動画生成AIを使い、キャラクターの画像や参照素材をもとに、AIが映像クリップ全体をまとめて生成する手法で制作しています。<br> キーフレームの間を後から埋める“補間”ではなく、生成モデルが映像をまるごと作り出す方式です。動きそのものを描くのはAIですが、どんな動き・間・感情にするかという演出を決め、参照素材や秒ごとの指示で狙いを伝え、生成された多数の候補から選び抜いて仕上げる——その総監督が私です。</p> </section><section id="s5"><h2><i>4</i>多くの案から、たった一つを選び抜く</h2>  <p>AIは“楽をする道具”ではなく、より良い表現を探すためのブレーンです。<br> 数多くの案を生成し、その中から最高の1枚・最適な動きを選び抜く。</p><p>そしてその選択と仕上げこそ、クリエイターの責任と技術が最も発揮される工程です。</p> </section><section id="s6"><h2><i>5</i>キャラクターと世界観こそ、創作の核</h2>  <p>どれだけAIが進化しても、キャラクターの個性や、物語の温度感や、世界の空気感は、人が育てるものです。<br> AIはその世界を“広げる道具”であって、置き換える存在ではありません。<br> IPは唯一無二の財産であり、作品づくりの中心にあります。</p> </section><section id="s7"><h2><i>6</i>数字を見るが、数字に支配されない</h2>  <p>再生数や反応は重要な指標ですが、数字のために方向性を変えることはしません。<br> 「自分が面白い」と「皆さんが見たい」が重なる地点で勝負します。</p> </section><section id="s8"><h2><i>7</i>AIと共に作る。そして作品の責任は私にある</h2>  <p>AIは大切なパートナーですが、構図、動き、世界観、仕上げなどすべての最終決定は私が行います。<br> AIに依存せず、ひとりのクリエイターとして責任と誇りを持って作品を届けます。</p> </section><p class="hi">制定日：2025年12月4日<br> 最終更新日：2026年6月24日</p></div></div>
+</main>
+<noscript><ul><li><a href="/company.html">会社情報</a></li><li><a href="/important.html">重要なお知らせ</a></li><li><a href="/buson-studio-business.html">企業向けサービス</a></li><li><a href="/hub.html">二次創作・商用利用ハブ</a></li><li><a href="/aruaru/map/">日本全国あるあるマップ</a></li><li><a href="/faq.html">よくあるご質問</a></li><li><a href="/about-site.html">このサイトについて</a></li><li><a href="/social-policy.html">ソーシャルメディアポリシー</a></li><li><a href="/privacy.html">プライバシーポリシー</a></li><li><a href="/creative-policy.html">クリエイティブポリシー</a></li><li><a href="/sitemap.html">サイトマップ</a></li><li><a href="https://takerbiz.com/">運営会社（株式会社TAKER）</a></li></ul></noscript>
+<footer><div class="wrap"><div class="sns" id="sns"></div><div class="fl" id="fl"></div><p>このサイトに掲載のイラスト・写真・文章の無断転載を禁じます。すべての著作権はBUSON STUDIOに帰属します。</p><p>© 2026 BUSON STUDIO All Rights Reserved.</p></div></footer>
+<script src="/top/data.js?v=7a472c60"></script>
+<script src="/top/lib.js?v=2169a022"></script>
+<script src="/top/kami.js?v=6278b324"></script>
+<script src="/top/menu.js?v=2eea0731"></script>
+<script src="/top/kotoba/pick.js?v=bced6760"></script>
 </body>
 </html>

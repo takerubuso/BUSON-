@@ -74,5 +74,5 @@ $('#find').oninput=find;
 $('#wipe').onclick=e=>{const b=e.target;if(b.dataset.sure){rec={};save();paint();home();delete b.dataset.sure;b.textContent='消しました'}else{b.dataset.sure=1;b.textContent='ほんとうに消す'}};
 $('#goQuiz').onclick=e=>{e.preventDefault();if(!narrow())$('#game').scrollIntoView({behavior:calm?'auto':'smooth'});quiz()};
 
-const st=PR.get(42);px=st.x;py=st.y;OK.t.setAttribute('dy','1.7em');mark(st);paint();home();size();document.fonts?.ready.then(size);addEventListener('resize',()=>{if(sea.clientWidth!==W||Math.abs(sea.clientHeight-H)>1)size()});
+const st=PR.get(42);px=st.x;py=st.y;OK.t.setAttribute('dy','1.7em');mark(st);paint();size();home();document.fonts?.ready.then(size);addEventListener('resize',()=>{if(sea.clientWidth!==W||Math.abs(sea.clientHeight-H)>1)size()});
 }

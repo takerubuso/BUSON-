@@ -6,8 +6,6 @@
 .ktip{display:block;padding:11px 16px;background:var(--ink);color:#fff;text-align:center;font:700 15px/1.45 -apple-system,"Segoe UI",Roboto,system-ui,sans-serif}.ktip:hover{background:var(--deep)}
 @media(max-width:860px){.lang summary{width:40px;height:40px;padding:0;justify-content:center}.lang summary span{display:none}}
 @media(max-width:560px){.bar .lang nav{position:fixed;top:calc(var(--bar) + 6px);inset-inline:10px;width:auto;grid-template-columns:repeat(2,minmax(0,1fr))}.bar:has(.lang) nav{gap:10px}.bar:has(.lang){gap:9px}.bar:has(.lang) .ask{padding-inline:9px}}
-@media(max-width:430px){html:lang(ja) .bar:has(.lang)>nav a[href="#can"]{display:none}}
-@media(max-width:400px){html:lang(ja) .bar:has(.lang)>nav{font-size:13px}}
 
 /* 11の言葉のページ：字の幅と折り返し */
 .kt body,.kt h2,.kt h3,.kt .cvm strong,.kt .kw b,.kt .yr li,.kt .vt h3{word-break:normal;overflow-wrap:break-word}.kt:lang(ko) body,.kt:lang(ko) :is(h2,h3,.cvm strong,.kw b,.yr li,.vt h3){word-break:keep-all}
@@ -35,4 +33,4 @@
 @media(max-width:980px){[dir=rtl] .yr ul{background:none}[dir=rtl] .yr li{margin:0}}
 @media(max-width:860px){[dir=rtl] .cva{padding:18px 14px 18px 100px}[dir=rtl] .menu .t em{border:var(--line) solid var(--ink)}[dir=rtl] .speed p{margin:0}[dir=rtl] .vm{border-left:0}}
 @media(max-width:360px){[dir=rtl] .menu .t strong{font-size:11.5px;letter-spacing:-.02em}}
-.w9 h2,.w9 .lead b,.w9 .k-title h1,.w9 .wall .next em,.w9 .fg strong,.w9 .day h3,.w9 .nl time,.w9 .nums b,.w9 .yh b,.w9 .yr time,.w9 .cv h1,.w9 .hb h1,.w9 .mp h1,.w9 .cva b,.w9 .cvw span,.w9 .cases h3,.w9 .cases dt,.w9 .tips h3,.w9 .end p,.w9 .big,.w9 .cnt strong,.w9 .st1 b,.w9 .rule h3,.w9 .six b::before,.w9 .pg47 b,.w9 .go b,.w9 .rs strong,.w9 .hanko b,.w9 .lst h3{font-weight:900}
+.w9 h2,.w9 .lead b,.w9 .k-title h1,.w9 .wall .next em,.w9 .fg strong,.w9 .day h3,.w9 .nl time,.w9 .nums b,.w9 .yh b,.w9 .yr time,.w9 .cv h1,.w9 .hb h1,.w9 .mp h1,.w9 .cva b,.w9 .cvw span,.w9 .cases h3,.w9 .cases dt,.w9 .tips h3,.w9 .end p,.w9 .big,.w9 .cnt strong,.w9 .st1 b,.w9 .rule h3,.w9 .six b::before,.w9 .pg47 b,.w9 .go b,.w9 .rs strong,.w9 .hanko b,.w9 .lst h3,.w9 .pc h3,.w9 .pc .en b{font-weight:900}

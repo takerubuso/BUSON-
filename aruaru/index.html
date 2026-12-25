@@ -1,323 +1,78 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BUSON のあるある漫画ガイド | 結婚・職業・日常・都道府県あるあるまとめ | BUSON STUDIO</title>
-
-    <link rel="icon" href="../images/favicon.png" type="image/png">
-    <meta name="description" content="あるある漫画家 BUSON の代表作「○○あるある」シリーズの公式ガイドハブ。結婚・夫婦あるある、親・子育てあるある、職業あるある、日常あるある、都道府県あるある、性格・人物あるある、部活動あるあるなど 1,500本超の漫画を分野別に紹介します。">
-
-    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link rel="stylesheet" href="../css/style.css?v=20260512">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="BUSON のあるある漫画ガイド | BUSON STUDIO">
-    <meta property="og:description" content="あるある漫画家 BUSON の代表作「○○あるある」シリーズの公式ガイドハブ。結婚・職業・日常・都道府県・人物特性・部活動あるある 1,500本超を分野別に紹介。">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://buson2025.com/aruaru/">
-    <meta property="og:image" content="https://buson2025.com/images/character/1.png">
-    <meta property="og:site_name" content="BUSON STUDIO">
-    <meta property="og:locale" content="ja_JP">
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@BUSON2025">
-    <meta name="twitter:title" content="BUSON のあるある漫画ガイド">
-    <meta name="twitter:description" content="あるある漫画家 BUSON の「○○あるある」シリーズ公式ガイドハブ。1,500本超を分野別に紹介。">
-    <meta name="twitter:image" content="https://buson2025.com/images/character/1.png">
-    <link rel="canonical" href="https://buson2025.com/aruaru/">
-
-    <!-- Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHBG7K5K04"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-ZHBG7K5K04');
-    </script>
-
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"BUSON のあるある漫画ガイド","url":"https://buson2025.com/aruaru/","description":"あるある漫画家 BUSON の「○○あるある」シリーズを分野別にまとめた公式ガイドハブ。","inLanguage":"ja-JP","isPartOf":{"@type":"WebSite","name":"BUSON STUDIO","url":"https://buson2025.com/"},"about":[{"@type":"Thing","name":"結婚・夫婦あるある"},{"@type":"Thing","name":"親・子育てあるある"},{"@type":"Thing","name":"職業あるある"},{"@type":"Thing","name":"日常あるある"},{"@type":"Thing","name":"都道府県あるある"},{"@type":"Thing","name":"性格・人物あるある"},{"@type":"Thing","name":"部活動あるある"}],"author":{"@type":"Person","name":"BUSON","url":"https://buson2025.com/"}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://buson2025.com/"},{"@type":"ListItem","position":2,"name":"あるある漫画ガイド","item":"https://buson2025.com/aruaru/"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"BUSON のあるある漫画はどこで読めますか?","acceptedAnswer":{"@type":"Answer","text":"BUSON のあるある漫画は buson.blog.jp(https://buson.blog.jp/) でほぼ毎日無料で更新されています。書籍版も多数刊行されています。"}},{"@type":"Question","name":"BUSON のあるある漫画にはどんなジャンルがありますか?","acceptedAnswer":{"@type":"Answer","text":"結婚・夫婦あるある、親・子育てあるある、職業あるある、日常あるある、都道府県あるある、性格・人物あるある、部活動あるあるなど 1,500本以上のテーマで描かれています。"}},{"@type":"Question","name":"BUSON とはどんな漫画家ですか?","acceptedAnswer":{"@type":"Answer","text":"BUSON はしきぶちゃんなどのキャラクターを生み出すクリエイター。SNS 総フォロワー100万人を超えるあるある漫画家で、書籍多数・大手企業ブランド・自治体とのコラボ実績があります。"}},{"@type":"Question","name":"BUSON のあるある漫画は書籍化されていますか?","acceptedAnswer":{"@type":"Answer","text":"はい、複数のあるあるテーマで書籍化されています。詳細は BUSON STUDIO 公式サイトの書籍紹介セクションをご覧ください。"}}]}</script>
-
-    <style>
-        body { margin: 0; font-family: 'M PLUS Rounded 1c', sans-serif; }
-        /* 連載「千年桜の約束」への入り口バナー */
-        .senzakura-banner { display: block; max-width: 880px; margin: 18px auto 0; padding: 0 20px; }
-        .senzakura-banner img { width: 100%; height: auto; display: block; border-radius: 14px; box-shadow: 0 4px 14px rgba(232,62,120,.18); transition: transform .15s, box-shadow .15s; }
-        .senzakura-banner img:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(232,62,120,.28); }
-        .aruaru-header { position: sticky; top: 0; background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,.06); padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; z-index: 100; }
-        .aruaru-header a { color: #ff6b88; text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; }
-        .aruaru-header img { height: 36px !important; width: auto !important; max-width: 180px; display: block; }
-        .aruaru-hero { text-align: center; padding: 60px 20px; background: linear-gradient(135deg, #fff5f7 0%, #ffe0e6 100%); }
-        .aruaru-hero h1 { font-size: 32px; color: #333; margin: 0 0 16px; line-height: 1.4; }
-        .aruaru-hero .lead { font-size: 16px; color: #666; max-width: 720px; margin: 0 auto 24px; line-height: 1.7; }
-        .aruaru-hero img { max-width: 200px; margin-top: 20px; }
-        .aruaru-cta { display: inline-block; background: #ff6b88; color: #fff; padding: 12px 28px; border-radius: 28px; text-decoration: none; font-weight: 700; margin: 8px; transition: opacity .2s; }
-        .aruaru-cta:hover { opacity: .85; }
-        .aruaru-cta-outline { background: #fff; color: #ff6b88; border: 2px solid #ff6b88; }
-        .aruaru-toc { max-width: 880px; margin: 40px auto; padding: 0 20px; }
-        .aruaru-toc h2 { font-size: 22px; color: #333; border-left: 4px solid #ff6b88; padding-left: 12px; margin-bottom: 20px; }
-        /* position:static は共通style.cssのモバイル用 nav ul{position:fixed;top:60px}（ハンバーガーメニュー用）を打ち消す。
-           これが効かないとスマホでジャンル一覧がページ上部に覆いかぶさる */
-        .aruaru-toc ul { list-style: none !important; padding: 0 !important; margin: 0 !important; display: grid !important; position: static !important; box-shadow: none !important; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
-        .aruaru-toc li { margin: 0 !important; padding: 0 !important; display: block !important; }
-        .aruaru-toc a { color: #333 !important; text-decoration: none !important; padding: 14px 16px !important; display: block !important; background: #faf7f7; border-radius: 10px; transition: all .2s; white-space: nowrap; text-align: center; font-weight: 500; }
-        .aruaru-toc a:hover { background: #ff6b88; color: #fff !important; transform: translateY(-2px); }
-        .aruaru-section { max-width: 880px; margin: 0 auto; padding: 50px 20px; border-bottom: 1px dashed #eee; }
-        .aruaru-section h2 { font-size: 26px; color: #333; margin: 0 0 12px; }
-        .aruaru-section .badge { display: inline-block; background: #ff6b88; color: #fff; font-size: 12px; padding: 4px 10px; border-radius: 12px; margin-right: 8px; }
-        .aruaru-section .summary { font-size: 15px; color: #555; line-height: 1.8; margin: 16px 0; }
-        .aruaru-section .examples { background: #faf7f7; border-radius: 12px; padding: 20px; margin: 20px 0; }
-        .aruaru-section .examples h3 { font-size: 16px; color: #ff6b88; margin: 0 0 12px; }
-        .aruaru-section .examples ul { margin: 0; padding-left: 20px; }
-        .aruaru-section .examples li { margin: 6px 0; color: #333; }
-        .aruaru-section .blog-link { display: inline-block; margin-top: 12px; color: #ff6b88; font-weight: 500; text-decoration: none; }
-        .aruaru-section .blog-link:hover { text-decoration: underline; }
-        .manga-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 24px 0; }
-        .manga-thumb { display: block; text-decoration: none; color: #333; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,.08); transition: transform .2s, box-shadow .2s; }
-        .manga-thumb:hover { transform: translateY(-3px); box-shadow: 0 6px 12px rgba(255,107,136,.2); }
-        .manga-thumb img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #faf7f7; }
-        .manga-thumb span { display: block; padding: 10px 12px; font-size: 13px; line-height: 1.5; font-weight: 500; }
-        .aruaru-about { background: #fafafa; padding: 50px 20px; text-align: center; }
-        .aruaru-about h2 { font-size: 24px; color: #333; }
-        .aruaru-about p { max-width: 680px; margin: 16px auto; color: #555; line-height: 1.8; }
-        .aruaru-footer { background: #333; color: #ddd; text-align: center; padding: 30px 20px; font-size: 13px; }
-        .aruaru-footer a { color: #fff; text-decoration: none; margin: 0 8px; }
-        @media (max-width: 600px) {
-            .aruaru-hero h1 { font-size: 24px; }
-            .aruaru-section h2 { font-size: 20px; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUSON のあるある漫画ガイド | 結婚・職業・日常・都道府県あるあるまとめ｜BUSON STUDIO</title>
+<meta name="description" content="あるある漫画家 BUSON の代表作「○○あるある」シリーズの公式ガイドハブ。結婚・夫婦あるある、親・子育てあるある、職業あるある、日常あるある、都道府県あるある、性格・人物あるある、部活動あるあるなど 1,500本超の漫画を分野別に紹介します。">
+<meta name="author" content="BUSON">
+<meta name="theme-color" content="#f65c72">
+<link rel="canonical" href="https://buson2025.com/aruaru/">
+<meta property="og:title" content="BUSON のあるある漫画ガイド | 結婚・職業・日常・都道府県あるあるまとめ｜BUSON STUDIO">
+<meta property="og:description" content="あるある漫画家 BUSON の代表作「○○あるある」シリーズの公式ガイドハブ。結婚・夫婦あるある、親・子育てあるある、職業あるある、日常あるある、都道府県あるある、性格・人物あるある、部活動あるあるなど 1,500本超の漫画を分野別に紹介します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buson2025.com/aruaru/">
+<meta property="og:image" content="https://buson2025.com/top/ogp-aruaru.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="BUSON STUDIO">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BUSON2025">
+<meta name="twitter:creator" content="@BUSON2025">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHBG7K5K04"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-ZHBG7K5K04')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"BUSON のあるある漫画ガイド","url":"https://buson2025.com/aruaru/","description":"あるある漫画家 BUSON の代表作「○○あるある」シリーズの公式ガイドハブ。結婚・夫婦あるある、親・子育てあるある、職業あるある、日常あるある、都道府県あるある、性格・人物あるある、部活動あるあるなど 1,500本超の漫画を分野別に紹介します。","inLanguage":"ja-JP","isPartOf":{"@type":"WebSite","name":"BUSON STUDIO","url":"https://buson2025.com/"},"about":[{"@type":"Thing","name":"結婚・夫婦あるある"},{"@type":"Thing","name":"親・子育てあるある"},{"@type":"Thing","name":"職業あるある"},{"@type":"Thing","name":"日常あるある"},{"@type":"Thing","name":"都道府県あるある"},{"@type":"Thing","name":"性格・人物あるある"},{"@type":"Thing","name":"部活動あるある"}],"author":{"@type":"Person","name":"BUSON","url":"https://buson2025.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://buson2025.com/"},{"@type":"ListItem","position":2,"name":"あるある漫画ガイド","item":"https://buson2025.com/aruaru/"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="/images/favicon.png" type="image/png"><link rel="stylesheet" href="/top/style.css?v=61d044d2"><link rel="stylesheet" href="/top/aruaru.css?v=2f75d736">
+<link rel="stylesheet" href="/top/menu.css?v=554e5bd1">
+<link rel="stylesheet" href="/top/kotoba/kotoba.css?v=92ac17e1">
 </head>
-<body>
-    <div class="aruaru-header">
-        <a href="../index.html"><img src="../images/logo.png" alt="BUSON STUDIO" height="32"></a>
-        <a href="../index.html">公式サイトへ戻る →</a>
+<body class="hon">
+<header class="bar">
+  <a class="logo" href="/"><img src="/top/img/logo.png" alt="BUSON STUDIO トップへ" width="100" height="36"></a>
+  <nav class="mn" id="mn" aria-label="サイトのメニュー"><a href="/" class=tp>トップ</a><a href="/#works">お仕事の実績</a><a href="/#ip">キャラクター</a><a href="/#new">新作</a><a href="/buson-studio-business.html">企業の方へ</a><a href="/aruaru/" aria-current=page>漫画</a><a href="/aruaru/map/">あるあるマップ</a><a href="/games/">ゲーム</a></nav>
+  <details class="lang"><summary aria-label="言葉を選ぶ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18z"/></svg><span lang="ja">日本語</span></summary><nav aria-label="言葉を選ぶ"><a href="/buson-studio-business.html" hreflang="ja" lang="ja" aria-current=page>日本語</a><a href="/en/business/" hreflang="en" lang="en">English</a><a href="/id/business/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/hi/business/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/business/" hreflang="es" lang="es">Español</a><a href="/vi/business/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/pt/business/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/th/business/" hreflang="th" lang="th">ไทย</a><a href="/ar/business/" hreflang="ar" lang="ar" dir=rtl>العربية</a><a href="/zh-tw/business/" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="/ko/business/" hreflang="ko" lang="ko">한국어</a><a href="/de/business/" hreflang="de" lang="de">Deutsch</a></nav></details>
+  <a class="ask" href="/buson-studio-business.html#order">お仕事の相談</a>
+  <button type="button" class="mnb" id="mnb" aria-expanded="false" aria-controls="mn"><i></i>メニュー</button>
+</header>
+<nav class="naka" aria-label="このページの中"><b>このページの中</b><a href="#shelf">本棚</a><a href="#rensai">連載</a><button type="button" id="one">おまかせで1本</button></nav>
+<main>
+  <section class="me" aria-labelledby="h">
+    <div class="wrap meg">
+      <div class="mel">
+        <h1 id="h">あるある漫画ガイド</h1>
+        <div class="sent" id="sent"></div>
+        <p class="ho">わくを押して、自分に変えてください。</p>
+      </div>
+      <div class="met" id="met"><button type="button" class="shikibu" id="hon-shikibu" aria-label="しきぶちゃん"><img src="/top/pose/stand.webp" alt=""></button></div>
+      <div class="cta"><button type="button" class="btn" id="any">ほかの人にする</button><a class="btn sub" id="share" href="https://x.com/intent/post">Xでシェア</a><button type="button" class="stop" id="stop" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M8 5v14M16 5v14"/><path class="g" d="M7 4.500v15l12-7.500z"/></svg><span>動きを止める</span></button></div>
     </div>
-
-    <main>
-        <!-- 連載マンガ「千年桜の約束」への導線（話数一覧ページ → ライブドアブログで読み進められる） -->
-        <a class="senzakura-banner" href="../senzakura/">
-            <img src="../images/senzakura/banner.png"
-                 alt="しきぶちゃん～千年桜の約束～ 連載中・第1話から無料で読める" loading="eager">
-        </a>
-
-        <section class="aruaru-hero">
-            <h1>BUSON のあるある漫画ガイド</h1>
-            <p class="lead">
-                あるある漫画家 BUSON が描く「○○あるある」シリーズ 1,500本超を分野別にご案内します。<br>
-                結婚・職業・日常・都道府県・人物特性・部活動など、共感度MAXのあるあるをお探しのジャンルから。
-            </p>
-            <a href="https://buson.blog.jp/" class="aruaru-cta" target="_blank" rel="noopener">漫画ブログを読む</a>
-            <a href="#categories" class="aruaru-cta aruaru-cta-outline">ジャンルから探す</a>
-        </section>
-
-        <nav class="aruaru-toc" id="categories">
-            <h2>ジャンル一覧</h2>
-            <ul>
-                <li><a href="#kekkon">💍 結婚・夫婦あるある</a></li>
-                <li><a href="#oyako">👶 親・子育てあるある</a></li>
-                <li><a href="#shokugyou">💼 職業あるある</a></li>
-                <li><a href="#nichijou">☕ 日常あるある</a></li>
-                <li><a href="#todoufuken">🗾 都道府県あるある</a></li>
-                <li><a href="#jinbutsu">😎 性格・人物あるある</a></li>
-                <li><a href="#butsudou">⚽ 部活動あるある</a></li>
-            </ul>
-        </nav>
-
-        <section class="aruaru-section" id="kekkon">
-            <h2><span class="badge">46本</span>結婚・夫婦あるある</h2>
-            <p class="summary">プロポーズ、結婚式準備、新婚生活、夫婦のすれ違いなど、結婚と夫婦生活にまつわる「あるある!」を漫画で。結婚の決め手、夫婦喧嘩の原因、共働き夫婦、義実家、再婚、離婚まで網羅。</p>
-            <div class="examples">
-                <h3>こんなテーマがあります</h3>
-                <ul>
-                    <li>結婚の決め手あるある / 結婚を悩む理由あるある</li>
-                    <li>こんなプロポーズをされたいあるある</li>
-                    <li>夫婦喧嘩の原因あるある / 仲良し夫婦あるある</li>
-                    <li>共働き夫婦あるある / 歳の差夫婦あるある</li>
-                    <li>夫を惚れ直す瞬間あるある / 妻の機嫌を良くするコツあるある</li>
-                </ul>
-            </div>
-            <div class="manga-gallery">
-                <a href="https://buson.blog.jp/archives/47117600.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/6/4/64ba36fe.png" alt="何度言っても治らない夫の言動あるある" loading="lazy"><span>何度言っても治らない夫の言動あるある</span></a>
-                <a href="https://buson.blog.jp/archives/47107365.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/f/6/f668a3ef.png" alt="結婚の決め手あるある" loading="lazy"><span>結婚の決め手あるある</span></a>
-                <a href="https://buson.blog.jp/archives/45210272.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/9/8/986016a0-s.png" alt="こんなプロポーズをされたいあるある" loading="lazy"><span>こんなプロポーズをされたいあるある</span></a>
-                <a href="https://buson.blog.jp/archives/45210183.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/2/a/2a04fb2e-s.png" alt="結婚のメリットあるある" loading="lazy"><span>結婚のメリットあるある</span></a>
-            </div>
-            <a href="https://buson.blog.jp/archives/cat_430298.html" class="blog-link" target="_blank" rel="noopener">→ 結婚・夫婦あるあるカテゴリの全 46 記事を読む</a>
-        </section>
-
-        <section class="aruaru-section" id="oyako">
-            <h2><span class="badge">91本</span>親・子育てあるある</h2>
-            <p class="summary">ママ・パパの子育てあるあるを漫画で。新米ママから幼児期、イヤイヤ期、反抗期まで全ステージのリアルなあるある。育児の悩みを共感に変える、 BUSON の親・子育てシリーズ。</p>
-            <div class="examples">
-                <h3>こんなテーマがあります</h3>
-                <ul>
-                    <li>新米ママあるある / 新米パパあるある</li>
-                    <li>ワンオペ育児あるある / ワーママあるある</li>
-                    <li>イヤイヤ期の子どもあるある / 反抗期あるある</li>
-                    <li>双子の子育て / ひとりっ子 / 末っ子あるある</li>
-                    <li>お母さんの言いがちセリフあるある</li>
-                </ul>
-            </div>
-            <div class="manga-gallery">
-                <a href="https://buson.blog.jp/archives/45777965.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/0/4/04c4be0d-s.png" alt="素敵なパパあるある" loading="lazy"><span>素敵なパパあるある</span></a>
-                <a href="https://buson.blog.jp/archives/45770713.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/c/7/c72a4ac5-s.png" alt="下の子あるある" loading="lazy"><span>下の子あるある</span></a>
-                <a href="https://buson.blog.jp/archives/45627561.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/7/c/7cb57134-s.png" alt="ワンオペ育児あるある" loading="lazy"><span>ワンオペ育児あるある</span></a>
-                <a href="https://buson.blog.jp/archives/45149739.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/7/b/7bbdcc35-s.png" alt="保育園児の子育てあるある" loading="lazy"><span>保育園児の子育てあるある</span></a>
-            </div>
-            <a href="https://buson.blog.jp/archives/cat_430300.html" class="blog-link" target="_blank" rel="noopener">→ 親・子育てあるあるカテゴリの全 91 記事を読む</a>
-        </section>
-
-        <section class="aruaru-section" id="shokugyou">
-            <h2><span class="badge">250本超</span>職業あるある</h2>
-            <p class="summary">教師、看護師、エンジニア、営業、保育士、美容師など、職業ごとの「現場あるある!」を漫画化。働く人の共感を呼ぶシリーズです。</p>
-            <div class="examples">
-                <h3>こんな職業を描いています</h3>
-                <ul>
-                    <li>教師あるある / 看護師あるある</li>
-                    <li>エンジニア・プログラマあるある</li>
-                    <li>営業職あるある / 事務職あるある</li>
-                    <li>美容師・保育士・接客業あるある</li>
-                </ul>
-            </div>
-            <div class="manga-gallery">
-                <a href="https://buson.blog.jp/archives/18526374.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/a/c/acfbc90a-s.png" alt="介護士あるある９選" loading="lazy"><span>介護士あるある９選</span></a>
-                <a href="https://buson.blog.jp/archives/25034141.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/3/3/336052fe-s.jpg" alt="学校司書あるある" loading="lazy"><span>学校司書あるある</span></a>
-                <a href="https://buson.blog.jp/archives/18525490.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/2/7/27895adf-s.png" alt="看護師あるある" loading="lazy"><span>看護師あるある</span></a>
-                <a href="https://buson.blog.jp/archives/26486545.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/e/0/e08d6d28-s.jpg" alt="男性看護師あるある" loading="lazy"><span>男性看護師あるある</span></a>
-            </div>
-            <a href="https://buson.blog.jp/archives/cat_355440.html" class="blog-link" target="_blank" rel="noopener">→ 職業あるあるカテゴリの全 250 記事を読む</a>
-        </section>
-
-        <section class="aruaru-section" id="nichijou">
-            <h2><span class="badge">1,100本超</span>日常あるある</h2>
-            <p class="summary">通勤通学、コンビニ、スーパー、SNS、家事など、毎日のなかでつい「わかる!」となる場面を切り取った日常あるあるシリーズ。BUSON の代表ジャンル。</p>
-            <div class="examples">
-                <h3>こんな場面を描いています</h3>
-                <ul>
-                    <li>通勤・通学あるある</li>
-                    <li>コンビニ・スーパーあるある</li>
-                    <li>SNS あるある / スマホあるある</li>
-                    <li>家事あるある / 休日あるある</li>
-                </ul>
-            </div>
-            <div class="manga-gallery">
-                <a href="https://buson.blog.jp/archives/46368382.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/3/f/3fb4b17f-s.png" alt="大人の余裕がある人とない人" loading="lazy"><span>大人の余裕がある人とない人</span></a>
-                <a href="https://buson.blog.jp/archives/46361134.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/d/3/d30b710c-s.png" alt="チャンスを掴む人と逃す人" loading="lazy"><span>チャンスを掴む人と逃す人</span></a>
-                <a href="https://buson.blog.jp/archives/46352068.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/d/3/d3c2a0d4-s.png" alt="メンタルが強い人と弱い人" loading="lazy"><span>メンタルが強い人と弱い人</span></a>
-            </div>
-            <a href="https://buson.blog.jp/archives/cat_367539.html" class="blog-link" target="_blank" rel="noopener">→ 日常あるあるカテゴリの全 1,037 記事を読む</a>
-        </section>
-
-        <section class="aruaru-section" id="todoufuken">
-            <h2><span class="badge">47都道府県</span>都道府県あるある</h2>
-            <p class="summary">北海道から沖縄まで、各都道府県の地域あるあるを漫画化。出身地の「あるある」、地元民しか分からないネタが満載。</p>
-            <p style="margin: 0 0 14px;"><a href="map/" class="aruaru-cta">🗾 日本地図から探す — 全国あるあるマップ</a></p>
-            <div class="examples">
-                <h3>こんな地域を描いています</h3>
-                <ul>
-                    <li>北海道あるある / 東京あるある</li>
-                    <li>大阪あるある / 京都あるある</li>
-                    <li>福岡あるある / 沖縄あるある</li>
-                    <li>その他 47都道府県を順次網羅中</li>
-                </ul>
-            </div>
-            <div class="manga-gallery">
-                <a href="https://buson.blog.jp/archives/25252573.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/1/8/188cf4b9-s.jpg" alt="埼玉県さいたま市あるある" loading="lazy"><span>埼玉県さいたま市あるある</span></a>
-                <a href="https://buson.blog.jp/archives/21345382.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/a/7/a7aafb63-s.png" alt="札幌あるある" loading="lazy"><span>札幌あるある</span></a>
-                <a href="https://buson.blog.jp/archives/24742185.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/d/6/d6c9780b-s.jpg" alt="宮城県仙台市あるある" loading="lazy"><span>宮城県仙台市あるある</span></a>
-                <a href="https://buson.blog.jp/archives/24687012.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/2/e/2e40e247-s.jpg" alt="長崎県五島市あるある" loading="lazy"><span>長崎県五島市あるある</span></a>
-            </div>
-            <a href="https://buson.blog.jp/archives/cat_376033.html" class="blog-link" target="_blank" rel="noopener">→ 都道府県あるあるカテゴリの全 52 記事を読む</a>
-        </section>
-
-        <section class="aruaru-section" id="jinbutsu">
-            <h2><span class="badge">72本</span>性格・人物あるある</h2>
-            <p class="summary">センス高い人、コミュ障、有能、頑固、ポジティブ、ネガティブ、優柔不断、繊細など、性格・人物タイプ別の「あるある!」を漫画で。自分や友達のタイプ診断にも。</p>
-            <div class="examples">
-                <h3>こんなタイプを描いています</h3>
-                <ul>
-                    <li>センス高めな人あるある / コミュ障あるある</li>
-                    <li>有能な人の特徴あるある / 頭がいい人あるある</li>
-                    <li>陽キャあるある / ネガティブな人あるある</li>
-                    <li>真面目な人あるある / マイペースな人あるある</li>
-                    <li>頑固な人あるある / 心配性な人あるある</li>
-                </ul>
-            </div>
-            <div class="manga-gallery">
-                <a href="https://buson.blog.jp/archives/47117650.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/4/6/462e27ac.png" alt="甘えるのが苦手な人あるある" loading="lazy"><span>甘えるのが苦手な人あるある</span></a>
-                <a href="https://buson.blog.jp/archives/47102610.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/d/e/de2f6822.png" alt="センス高めな人あるある" loading="lazy"><span>センス高めな人あるある</span></a>
-                <a href="https://buson.blog.jp/archives/47096066.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/e/b/ebb2f88b.png" alt="無理しすぎな人あるある" loading="lazy"><span>無理しすぎな人あるある</span></a>
-                <a href="https://buson.blog.jp/archives/47087459.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/1/5/15b40ee0.png" alt="コミュ障のメリットあるある" loading="lazy"><span>コミュ障のメリットあるある</span></a>
-            </div>
-            <a href="https://buson.blog.jp/archives/cat_430299.html" class="blog-link" target="_blank" rel="noopener">→ 性格・人物あるあるカテゴリの全 90 記事を読む</a>
-        </section>
-
-        <section class="aruaru-section" id="butsudou">
-            <h2><span class="badge">学生向け</span>部活動あるある</h2>
-            <p class="summary">野球、サッカー、バスケ、吹奏楽、文化部など、学生時代の部活動あるあるを漫画化。あの頃の「青春」を思い出す共感ネタが満載。</p>
-            <div class="examples">
-                <h3>こんな部活を描いています</h3>
-                <ul>
-                    <li>野球部あるある / サッカー部あるある</li>
-                    <li>バスケ部あるある / バレー部あるある</li>
-                    <li>吹奏楽部あるある / 演劇部あるある</li>
-                    <li>文化部あるある / 美術部あるある</li>
-                </ul>
-            </div>
-            <div class="manga-gallery">
-                <a href="https://buson.blog.jp/archives/21400022.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/a/c/accee172-s.jpg" alt="帰宅部あるある" loading="lazy"><span>帰宅部あるある</span></a>
-                <a href="https://buson.blog.jp/archives/25208544.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/f/c/fcde6eea-s.jpg" alt="各種部活動にありがちなことまとめ" loading="lazy"><span>各種部活動まとめ</span></a>
-                <a href="https://buson.blog.jp/archives/23841822.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/5/9/59a7792a-s.png" alt="野球部あるある" loading="lazy"><span>野球部あるある</span></a>
-                <a href="https://buson.blog.jp/archives/23841845.html" target="_blank" rel="noopener" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/0/f/0f90516e-s.png" alt="放送部あるある" loading="lazy"><span>放送部あるある</span></a>
-            </div>
-            <a href="https://buson.blog.jp/archives/cat_367099.html" class="blog-link" target="_blank" rel="noopener">→ 部活動あるあるカテゴリの全 28 記事を読む</a>
-        </section>
-
-        <section class="aruaru-section" id="series" style="background: linear-gradient(135deg, #fdf5fa 0%, #f0e5ed 100%); border-bottom: none;">
-            <h2><span class="badge" style="background: #b8336a;">大長編</span>連載作品 ドラマしきぶ シリーズ</h2>
-            <p class="summary">BUSON が描く ドラマしきぶ シリーズ全 11作品。 各シリーズの全話を時系列で辿れる目次ページを用意しました。</p>
-            <div class="manga-gallery">
-                <a href="genji.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/a/d/ad84c4c3-s.png" alt="超現代風源氏物語" loading="lazy"><span><strong>超現代風源氏物語</strong>(853話)</span></a>
-                <a href="insta.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/9/d/9d9a9833-s.jpg" alt="インスタフォロワーさんの物語" loading="lazy"><span>インスタフォロワーさんの物語(272話)</span></a>
-                <a href="kowai.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/0/c/0c7545c7-s.jpg" alt="本当にあった怖い話" loading="lazy"><span>本当にあった怖い話(75話)</span></a>
-                <a href="ijime.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/f/a/fa3d1c37-s.jpg" alt="イジメの主犯との戦い" loading="lazy"><span>イジメの主犯との戦い(30話)</span></a>
-                <a href="kirei.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/8/b/8bb9121b-s.jpg" alt="キレイの魔法にかけられて" loading="lazy"><span>キレイの魔法にかけられて(24話)</span></a>
-                <a href="girlsbar.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/e/f/ef74fd32-s.jpg" alt="ガールズバーのクソ客対処法" loading="lazy"><span>ガールズバーのクソ客対処法(21話)</span></a>
-                <a href="otsubone.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/f/9/f98663e5-s.jpg" alt="お局上司との戦い" loading="lazy"><span>お局上司との戦い(21話)</span></a>
-                <a href="claimer.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/6/5/65adaa73-s.jpg" alt="理不尽クレーマーの襲来" loading="lazy"><span>理不尽クレーマーの襲来(21話)</span></a>
-                <a href="dog.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/0/5/05a10949-s.jpg" alt="崩壊した家族関係と愛犬" loading="lazy"><span>崩壊した家族関係と愛犬(21話)</span></a>
-                <a href="brother.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/6/a/6a798051-s.jpg" alt="兄が変わった理由" loading="lazy"><span>兄が変わった理由(21話)</span></a>
-                <a href="girlfriend.html" class="manga-thumb"><img src="https://livedoor.blogimg.jp/buson2025/imgs/2/7/27978bff-s.jpg" alt="恋愛を邪魔する女友達" loading="lazy"><span>恋愛を邪魔する女友達(21話)</span></a>
-            </div>
-        </section>
-
-        <section class="aruaru-about">
-            <h2>あるある漫画家 BUSON について</h2>
-            <p>
-                BUSON(ブソン) は「しきぶちゃん」などのキャラクターを生み出すクリエイター。<br>
-                SNS総フォロワー 100万人超、書籍多数、大手企業・自治体とのコラボ実績豊富な、日本を代表するあるある漫画家です。
-            </p>
-            <p>
-                毎日 buson.blog.jp で新作あるある漫画を投稿中。気に入ったあるあるはぜひ X / Instagram / LINE 公式アカウントもフォローしてください。
-            </p>
-            <a href="../index.html" class="aruaru-cta">BUSON STUDIO 公式サイトへ</a>
-            <a href="https://buson.blog.jp/" class="aruaru-cta aruaru-cta-outline" target="_blank" rel="noopener">漫画ブログを読む</a>
-        </section>
-    </main>
-
-    <footer class="aruaru-footer">
-        <div>
-            <a href="../index.html">公式サイト</a> |
-            <a href="../about-site.html">このサイトについて</a> |
-            <a href="../privacy.html">プライバシーポリシー</a> |
-            <a href="../creative-policy.html">クリエイティブポリシー</a>
-        </div>
-        <p style="margin-top: 12px;">© 2026 BUSON STUDIO All Rights Reserved.</p>
-    </footer>
+  </section>
+  <section class="tana" id="shelf">
+    <div class="wrap">
+      <div class="th"><h2>あるあるの本棚</h2><p class="kazu" aria-live="polite"><b id="kazu"></b>本</p>
+        <label class="sagasu"><span>言葉でさがす</span><input type="search" id="q" autocomplete="off" placeholder="猫、ママ友、コンビニ"></label></div>
+      <div class="pick" id="genre" role="group" aria-label="ジャンル"></div>
+      <a class="chizu" id="chizu" href="/aruaru/map/" hidden><b>日本地図からえらぶ</b><span>県を押すと、しきぶちゃんが飛んでいきます</span><img src="/top/img/map.webp" alt="" loading="lazy"></a>
+      <div class="books" id="books"></div>
+      <p class="nai" id="nai" hidden>見つかりませんでした。短い言葉で、もう一度どうぞ。</p>
+      <button type="button" class="btn sub motto" id="motto" hidden>もっと見る</button>
+    </div>
+  </section>
+  <section class="ren" id="rensai">
+    <div class="wrap"><h2>つづけて読む、連載</h2><div id="works"></div></div>
+  </section>
+</main>
+<noscript><h2>分野ごとの一覧</h2><ul><li><a href="https://buson.blog.jp/archives/cat_355440.html">職業あるある</a></li><li><a href="https://buson.blog.jp/archives/cat_376033.html">都道府県あるある</a></li><li><a href="https://buson.blog.jp/archives/cat_430299.html">性格・人物あるある</a></li><li><a href="https://buson.blog.jp/archives/cat_430300.html">親・子育てあるある</a></li><li><a href="https://buson.blog.jp/archives/cat_430298.html">結婚・夫婦あるある</a></li><li><a href="https://buson.blog.jp/archives/cat_367099.html">部活動あるある</a></li><li><a href="https://buson.blog.jp/archives/cat_367539.html">日常あるある</a></li></ul><h2>連載</h2><ul><li><a href="/aruaru/genji.html">超現代風源氏物語</a></li><li><a href="/senzakura/">しきぶちゃん〜千年桜の約束〜</a></li><li><a href="/aruaru/ijime.html">イジメの主犯との戦い</a></li><li><a href="/aruaru/kirei.html">キレイの魔法にかけられて</a></li><li><a href="/aruaru/otsubone.html">お局上司との戦い</a></li><li><a href="/aruaru/brother.html">昔は優しかった兄が変わった理由</a></li><li><a href="/aruaru/dog.html">崩壊した家族関係と愛犬</a></li><li><a href="/aruaru/claimer.html">理不尽クレーマーの襲来</a></li><li><a href="/aruaru/girlsbar.html">ガールズバーのクソ客対処法</a></li><li><a href="/aruaru/girlfriend.html">私の恋愛を邪魔してくる女友達</a></li><li><a href="/aruaru/insta.html">フォロワーさんの物語</a></li><li><a href="/aruaru/kowai.html">本当にあった怖い話</a></li></ul><ul><li><a href="/company.html">会社情報</a></li><li><a href="/important.html">重要なお知らせ</a></li><li><a href="/buson-studio-business.html">企業向けサービス</a></li><li><a href="/hub.html">二次創作・商用利用ハブ</a></li><li><a href="/aruaru/map/">日本全国あるあるマップ</a></li><li><a href="/faq.html">よくあるご質問</a></li><li><a href="/about-site.html">このサイトについて</a></li><li><a href="/social-policy.html">ソーシャルメディアポリシー</a></li><li><a href="/privacy.html">プライバシーポリシー</a></li><li><a href="/creative-policy.html">クリエイティブポリシー</a></li><li><a href="/sitemap.html">サイトマップ</a></li><li><a href="https://takerbiz.com/">運営会社（株式会社TAKER）</a></li></ul></noscript>
+<footer><div class="wrap"><div class="sns" id="sns"></div><div class="fl" id="fl"></div><p>このサイトに掲載のイラスト・写真・文章の無断転載を禁じます。すべての著作権はBUSON STUDIOに帰属します。</p><p>© 2026 BUSON STUDIO All Rights Reserved.</p></div></footer>
+<script src="/top/data.js?v=7a472c60"></script>
+<script src="/top/aruaru-data.js?v=607551bb"></script>
+<script src="/top/lib.js?v=2169a022"></script>
+<script src="/top/aruaru.js?v=c1e434c4"></script>
+<script src="/top/menu.js?v=2eea0731"></script>
+<script src="/top/kotoba/pick.js?v=bced6760"></script>
 </body>
 </html>
